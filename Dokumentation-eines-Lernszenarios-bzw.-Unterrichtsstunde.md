@@ -25,8 +25,9 @@
   
 
 ## Module
+Weitere Informationen zum Ablauf einzelner Module:
 
-* (Zuviel) Zeit im Internet verbringen
+* [(Zuviel) Zeit im Internet verbringen](https://github.com/datenklaus-app/datenklaus_webapp/wiki/Modul:-(Zu-viel)-Zeit-im-Internet-verbringen)
 * Wie funktioniert das Internet?
 * Trackingmethoden und Gegenmaßnahmen
 * sicheres Passwort
