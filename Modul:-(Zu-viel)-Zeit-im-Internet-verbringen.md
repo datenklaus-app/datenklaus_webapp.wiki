@@ -1,8 +1,8 @@
-# Start: Annis früher ausgearbeitetes Modul zum Thema (Links führen zum Git der Uni Leipzig!)
+## Start: Annis früher ausgearbeitetes Modul zum Thema (Links führen zum Git der Uni Leipzig!)
 
 **Zu ergänzen**: Warum werden Programme so designt, dass wir viel Zeit mit ihnen verbringen? (UX)
 
-### Hast du schon einmal zu viel Zeit im Internet verbracht? 
+#### Frage 1: Hast du schon einmal zu viel Zeit im Internet verbracht? 
 
 [JA](https://git.informatik.uni-leipzig.de/jur13fhs/datenklaus-projekt-praktikum-wise1819/wikis/zu-viel-Zeit-im-Internet-verbracht#was-glaubst-du-wie-viele-jugendliche-im-alter-zwischen-13-und-16-jahren-ein-problem-darin-sehen-zu-viel-zeit-im-internet-zu-verbringen)
 
@@ -10,27 +10,27 @@
 
 ------
 
-### Was glaubst du denn, wie viele Jugendliche im Alter zwischen 13 und 16 Jahren ein Problem darin sehen, zu viel Zeit im Internet zu verbringen?
+#### Frage 2: Was glaubst du denn, wie viele Jugendliche im Alter zwischen 13 und 16 Jahren ein Problem darin sehen, zu viel Zeit im Internet zu verbringen?
 
 - Interaktive Infografik ohne Auflösung
   [>>](https://git.informatik.uni-leipzig.de/jur13fhs/datenklaus-projekt-praktikum-wise1819/wikis/zu-viel-Zeit-im-Internet-verbracht#so-geht-es-mehr-als-8-von-10-jugendlichen-im-alter-zwischen-13-und-16-jahren-sie-sagen-das-gr%C3%B6%C3%9Fte-problem-des-internets-sei-dass-es-sie-davon-abh%C3%A4lt-ihre-zeit-richtig-einteilen-zu-k%C3%B6nnen-)
 
 ------
 
-### Wirklich? Aber schätze doch trotzdem einfach mal, wie viele Jugendliche darin sogar ein Problem sehen... 
+#### Frage 3: Wirklich? Aber schätze doch trotzdem einfach mal, wie viele Jugendliche darin sogar ein Problem sehen... 
 
 - Interaktive Infografik ohne Auflösung
   [>>](https://git.informatik.uni-leipzig.de/jur13fhs/datenklaus-projekt-praktikum-wise1819/wikis/zu-viel-Zeit-im-Internet-verbracht#so-geht-es-mehr-als-8-von-10-jugendlichen-im-alter-zwischen-13-und-16-jahren-sie-sagen-das-gr%C3%B6%C3%9Fte-problem-des-internets-sei-dass-es-sie-davon-abh%C3%A4lt-ihre-zeit-richtig-einteilen-zu-k%C3%B6nnen-)
 
 ------
-
-### So geht es mehr als 8 von 10 Jugendlichen im Alter zwischen 13 und 16 Jahren. Sie sagen, das größte Problem des Internets sei, dass es sie davon abhält, ihre Zeit richtig einteilen zu können. ![schockiert](uploads/e817c17beb24f32d8b17a1867901a899/schockiert.PNG)
+### Visualisierung der Ergebnisse/weiterführende Infos
+#### So geht es mehr als 8 von 10 Jugendlichen im Alter zwischen 13 und 16 Jahren. Sie sagen, das größte Problem des Internets sei, dass es sie davon abhält, ihre Zeit richtig einteilen zu können. ![schockiert](uploads/e817c17beb24f32d8b17a1867901a899/schockiert.PNG)
 
 - Auflösung Infografik [>>](https://git.informatik.uni-leipzig.de/jur13fhs/datenklaus-projekt-praktikum-wise1819/wikis/zu-viel-Zeit-im-Internet-verbracht#real-talk)
 
 ------
 
-# Soziale Medien
+## Soziale Medien
 
 ### Real Talk: 
 
