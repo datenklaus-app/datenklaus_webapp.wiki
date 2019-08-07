@@ -1,1 +1,26 @@
+# Unterrichtsstunde / Lernszenario "Datenklaus"
+
+## (möglicher) Ablauf 
+
+### Vorbereitungen der Lehrkraft für die Nutzung von Datenklaus
+
+- (PDF-)Handbuch zur Nutzung des Programms durchlesen
+- Installation des Programms via WLAN/raspberry pi (Beilage einer Zusatzanleitung) auf den jeweiligen devices 
+- Einrichtung eines Klassenzimmers: Benennung des Klassenzimmers nach Kürzel (?), Auswahl der zu bearbeitenden Module und Bestätigung durch Lehrkraft -> Klassenzimmer eingerichtet, Nutzung durch die Schüler*innen vorbereitet
+
+### Ablauf in der Stunde
+
+- Beginn der Stunde mit Einführung in das Programm: Was machen wir damit? Was wollen wir heute lernen? (Nutzungs- und Verhaltensregeln?)
+- Sollten nicht genügend Tablets für alle zur Verfügung stehen: Einteilung der Schüler*innen in Kleingruppen à 2-3 SuS 
+
+- Start der App: 
+
+  Startseite -> Nutzungskontext "Schule" -> Erstellen eines Nutzer*innen-Kontos durch Auswahl eines Alias (Kürzel-Vorgabe?), Raumauswahl (Klassenzimmer-Kürzel) -> (Avatar-Auswahl) -> Übersicht der heutigen (Modul-)Themen: evtl. im Plenum Gespräch über Themen, was erwarte ich?
+
+- **Start der Module** (evtl. durch Lehrkraft freigeschaltet, falls zuvor über die Themen gesprochen wird?)
+
+  
+
+### Ablauf der einzelnen Module
+
 tba
