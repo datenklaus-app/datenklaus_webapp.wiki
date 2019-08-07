@@ -24,4 +24,7 @@
 
 ## Module
 
-tba
+* (Zuviel) Zeit im Internet verbringen
+* Wie funktioniert das Internet?
+* Trackingmethoden und Gegenmaßnahmen
+* sicheres Passwort
