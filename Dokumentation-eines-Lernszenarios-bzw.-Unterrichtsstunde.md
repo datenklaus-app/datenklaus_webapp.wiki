@@ -20,6 +20,8 @@
 
 - **[Start der Module](https://github.com/datenklaus-app/datenklaus_webapp/wiki/Dokumentation-eines-Lernszenarios-bzw.-Unterrichtsstunde#module)** (evtl. durch Lehrkraft freigeschaltet, falls zuvor über die Themen gesprochen wird?)
 
+
+- Nach Abschluss der Module: Diskussion im Plenum (Was haben wir gelernt? Was war neu, was kannte ich schon? etc.)
   
 
 ## Module
