@@ -1,5 +1,5 @@
 - Überarbeitetes Modul 
-- [Annis früher ausgearbeitetes Modul zum Thema] (https://github.com/datenklaus-app/datenklaus_webapp/wiki/Modul:-(Zu-viel)-Zeit-im-Internet-verbringen#start-links-f%C3%BChren-zum-git-der-uni-leipzig)
+- [Annis früher ausgearbeitetes Modul zum Thema](https://github.com/datenklaus-app/datenklaus_webapp/wiki/Modul:-(Zu-viel)-Zeit-im-Internet-verbringen#start-links-f%C3%BChren-zum-git-der-uni-leipzig)
 
 ## Start (Links führen zum Git der Uni Leipzig!)
 
