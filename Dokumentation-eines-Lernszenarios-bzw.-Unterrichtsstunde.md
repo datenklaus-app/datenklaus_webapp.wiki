@@ -18,7 +18,7 @@
 
   Startseite -> Nutzungskontext "Schule" -> Erstellen eines Nutzer*innen-Kontos durch Auswahl eines Alias (Kürzel-Vorgabe?), Raumauswahl (Klassenzimmer-Kürzel) -> (Avatar-Auswahl) -> Übersicht der heutigen (Modul-)Themen: evtl. im Plenum Gespräch über Themen, was erwarte ich?
 
-- **[Start der Module](https://github.com/datenklaus-app/datenklaus_webapp/wiki/Dokumentation-eines-Lernszenarios-bzw.-Unterrichtsstunde#ablauf-der-einzelnen-module)** (evtl. durch Lehrkraft freigeschaltet, falls zuvor über die Themen gesprochen wird?)
+- **[Start der Module](https://github.com/datenklaus-app/datenklaus_webapp/wiki/Dokumentation-eines-Lernszenarios-bzw.-Unterrichtsstunde#module)** (evtl. durch Lehrkraft freigeschaltet, falls zuvor über die Themen gesprochen wird?)
 
   
 
