@@ -1,9 +1,13 @@
 - Überarbeitetes Modul 
 - [Annis früher ausgearbeitetes Modul zum Thema](https://github.com/datenklaus-app/datenklaus_webapp/wiki/Modul:-(Zu-viel)-Zeit-im-Internet-verbringen#start-links-f%C3%BChren-zum-git-der-uni-leipzig)
 
-## Start (Links führen zum Git der Uni Leipzig!)
+# Überarbeitetes Modul/Ablauf
 
-**Zu ergänzen**: Warum werden Programme so designt, dass wir viel Zeit mit ihnen verbringen? (UX)
+### Hinführung zum Thema: Ergebnisse der Studie ["DIVSI U25-Studie: Euphorie war gestern" (2018)](https://www.bmfsfj.de/bmfsfj/neue-studie-zur--generation-internet--vorgestellt/130738)
+- 
+
+# Start (Links führen zum Git der Uni Leipzig!)
+
 
 #### Frage 1: Hast du schon einmal zu viel Zeit im Internet verbracht? 
 
