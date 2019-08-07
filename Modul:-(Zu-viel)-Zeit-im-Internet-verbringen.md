@@ -1,4 +1,7 @@
-## Start: Annis früher ausgearbeitetes Modul zum Thema (Links führen zum Git der Uni Leipzig!)
+- Überarbeitetes Modul 
+- Annis früher ausgearbeitetes Modul zum Thema
+
+## Start (Links führen zum Git der Uni Leipzig!)
 
 **Zu ergänzen**: Warum werden Programme so designt, dass wir viel Zeit mit ihnen verbringen? (UX)
 
