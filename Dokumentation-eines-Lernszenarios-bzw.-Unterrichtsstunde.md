@@ -22,6 +22,6 @@
 
   
 
-### Ablauf der einzelnen Module
+## Module
 
 tba
