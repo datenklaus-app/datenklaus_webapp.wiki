@@ -7,6 +7,7 @@
 - (PDF-)Handbuch zur Nutzung des Programms durchlesen
 - Installation des Programms via WLAN/raspberry pi (Beilage einer Zusatzanleitung) auf den jeweiligen devices 
 - Einrichtung eines Klassenzimmers: Benennung des Klassenzimmers nach Kürzel (?), Auswahl der zu bearbeitenden Module und Bestätigung durch Lehrkraft -> Klassenzimmer eingerichtet, Nutzung durch die Schüler*innen vorbereitet
+- ?(Bei Nutzung des Programms auf einem device durch mehrere SuS in Kleingruppen: Vorauswahl der Lehrkraft "Gruppenarbeit" oder bei individueller Nutzung "Einzelne Nutzung")
 
 ### Ablauf in der Stunde
 
