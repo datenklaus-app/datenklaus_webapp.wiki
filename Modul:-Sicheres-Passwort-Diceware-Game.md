@@ -35,15 +35,13 @@ Was du brauchst:
 5. Sollte dir ein Wort unbekannt sein oder nicht gefallen, würfel einfach nochmal. Es ist jedoch wichtig, dass der Zufall die Zahlenkombi und somit das Wort bestimmt - Lieblingswort aussuchen gilt leider als Schummeln und wird vom Datenklaus bestraft! 
 6. Falls die Verwendung eines Sonderzeichens, eines Großbuchstabens oder einer Zahl für das Passwort vorgegeben ist, fügst du einfach an einer beliebigen Stelle etwas ein. Lieblingszahlen und -zeichen sind hier erlaubt :)
 
-**Disclaimer**
-Dein richtiges Passwort solltest du Zuhause, für dich alleine, würfeln. Es spricht aber nichts dagegen, das Spielprinzip im Unterricht auszuprobieren! 
 
 #### Karte: Eingabefeld Würfelkombination und Wortsuche
 
-#### Erklärung Diceware-Prinzip für Interessierte (tba)
+#### Karte: Begründung für Diceware-Passwort (tba)
  
 - Social Engineering 
 - Länge
 - leichter merkbar 
 
-#### Passwort-Manager
+#### Karte: Passwort-Manager (tba)
