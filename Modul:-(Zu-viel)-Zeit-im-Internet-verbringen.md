@@ -4,8 +4,31 @@
 ## Überarbeitetes Modul/Ablauf
 
 ### Hinführung zum Thema
-- ausgewählte Ergebnisse der Studie ["DIVSI U25-Studie: Euphorie war gestern" (2018)](https://www.bmfsfj.de/bmfsfj/neue-studie-zur--generation-internet--vorgestellt/130738) grafisch dargestellt mit Hinführungstext:
-tba
+
+#### 1. Karte: Text mit kleinen Bildchen
+*Tortengrafik Internetnutzung (tba)*
+
+99% der 14 bis 24-jährigen sind täglich im Internet(1) - ob mit dem Smartphone, am Tablet oder Rechner - alle sind online, aus den unterschiedlichsten Gründen: Ein Video auf Youtube anschauen, mal eben durch Instagram oder tiktok scrollen, über einen Messengerdienst mit Freunden chatten oder einfach nur auf Wikipedia etwas nachlesen. Wir nutzen das Internet, um Zugang zu Informationen zu erhalten und verschiedene Dienstleistungen (wie z.B. Webseiten oder Apps) verwenden zu können. Doch ist es oftmals ein schmaler Grad zwischen einer hilfreichen Technologie, die unser Leben erleichtern kann, und einer gleichzeitigen Abhängigkeit  - so befürchten zwei Drittel der Befragten "internetsüchtig" zu sein (ebd). 
+
+*Grafik Angst vor Internetsucht (tba)*
+*Klick: Weiter*
+
+#### 2. Karte: Text 
+Neben der gefürchteten Abhängigkeit spielt bei Jugendlichen noch etwas anderes eine wichtige Rolle, nämlich mangelnde Aufklärung im Hinblick auf die Chancen und Risiken bei der Nutzung internetbasierter Dienstleistungen und Geräte: 69% der Befragten gaben an, in der Schule nicht zufriedenstellend Wissen vermittelt zu bekommen, das ihnen einen soueränen Umgang ermöglichen würde. Wir wollen das nun, gemeinsam mit euch, ändern! :)
+
+*Klick: Zurück/Weiter*
+
+#### 3. Karte: Text / Hinführung zum Fragebogen
+Bevor wir uns aber in die Welt des Datenklaus begeben, um uns praktisches Internet-Wissen anzueignen, wollen wir von dir bzw. euch wissen, wie ihr das Internet nutzt und wie ihr zu eurem Nutzungsverhalten steht. Eure Angaben werden anonymisiert verarbeitet und dienen später als Grundlage für eine gemeinsame Diskussion im Klassenplenum (?). 
+
+*Klick: Zurück/Weiter*
+
+_______
+Quelle:
+
+(1) DIVSI U25-Studie: Euphorie war gestern. Die "Generation Internet" zwischen Glück und Abhängigkeit (2018), S. 12
+- ausgewählte Ergebnisse der Studie ["DIVSI U25-Studie: Euphorie war gestern" (2018)](https://www.bmfsfj.de/bmfsfj/neue-studie-zur--generation-internet--vorgestellt/130738)
+
 
 ### Abfrage von Parametern bez. Nutzungsverhalten
 - 
