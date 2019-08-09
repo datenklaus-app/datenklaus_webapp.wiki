@@ -38,9 +38,8 @@ Was du brauchst:
 **Disclaimer**
 Dein richtiges Passwort solltest du Zuhause, für dich alleine, würfeln. Es spricht aber nichts dagegen, das Spielprinzip im Unterricht auszuprobieren! 
 
+#### Karte: Eingabefeld Würfelkombination und Wortsuche
+
 #### Erklärung Diceware-Prinzip für Interessierte (tba)
-
  
-
-
 
