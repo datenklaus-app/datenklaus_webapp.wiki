@@ -58,7 +58,7 @@ Wofür nutzt du das Internet? (ist die wichtig?)
 - etc.
 
 #### Weitere mögliche Fragen:
-Wie viel Zeit verbringt ihr mit diesen Geräten am Tag? 
+- Wie viel Zeit verbringt ihr mit diesen Geräten am Tag? 
 - Art der Nutzung: Unterhaltung (Spiele, Youtube), Chatten (Messenger), Informationen (Nachrichten, Wikipedia)
 - Dauer der Nutzung: wieviel Zeit auf welchen Plattformen (grobe Angabe, mit weiterführendem Hinweis: Kann ich im Gerät nachschauen, wieviel Zeit ich wo verbringe? geht bei iPhone, denke Android auch? Jeweils für beide Systeme Informationen bereitstellen -> mit Link auf Eintrag im Glossar/Lexikon)
 
