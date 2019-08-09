@@ -32,7 +32,8 @@ Quelle:
 
 
 ### Abfrage von Parametern bez. Nutzungsverhalten
-*unter Vorbehalten*
+unter Vorbehalten!
+
 *Ziel*: Sensibilisierung bzw. erste Reflexion über eigenes Nutzungsverhalten bzw. Nutzung digitaler Dienste 
 
 #### Karte Frage 1
