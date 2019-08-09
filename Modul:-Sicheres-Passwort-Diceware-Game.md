@@ -24,7 +24,7 @@ Was du brauchst:
 - Fünf Würfel (und evtl. einen Becher)
 - Stift und Zettel
 
-- Falls das Spiel außerhalb von Datenklaus gespielt wird: Die gleiche Wortliste findet sich [hier](http://world.std.com/%7Ereinhold/diceware_german.txt). 
+- Falls das Spiel außerhalb von Datenklaus gespielt wird: Die in der App verwendete Wortliste findet sich auch [hier](http://world.std.com/%7Ereinhold/diceware_german.txt). 
 
 **So gehst du vor:**
 
