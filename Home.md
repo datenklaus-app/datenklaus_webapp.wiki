@@ -8,6 +8,7 @@ Hier befindet sich der inhaltliche Teil der App "Datenklaus".
 
 * #### [Glossar/Lexikon](https://github.com/datenklaus-app/datenklaus_webapp/wiki/Glossar-Lexikon)
 
+
 #### Zu den Modulen:
 - [(Zuviel) Zeit im Internet verbringen](https://github.com/datenklaus-app/datenklaus_webapp/wiki/Modul:-(Zu-viel)-Zeit-im-Internet-verbringen)
 - [Wie funktioniert das Internet?](https://github.com/datenklaus-app/datenklaus_webapp/wiki/Modul:-Wie-funktioniert-das-Internet%3F)
