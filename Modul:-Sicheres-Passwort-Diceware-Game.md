@@ -42,4 +42,6 @@ Dein richtiges Passwort solltest du Zuhause, für dich alleine, würfeln. Es spr
 
 #### Erklärung Diceware-Prinzip für Interessierte (tba)
  
-
+- Social Engineering 
+- Länge
+- leichter merkbar 
