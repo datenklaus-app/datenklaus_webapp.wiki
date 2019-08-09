@@ -45,3 +45,5 @@ Dein richtiges Passwort solltest du Zuhause, für dich alleine, würfeln. Es spr
 - Social Engineering 
 - Länge
 - leichter merkbar 
+
+#### Passwort-Manager
