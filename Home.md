@@ -2,7 +2,7 @@
 
 Hier befindet sich der inhaltliche Teil der App "Datenklaus". 
 
-#### [Dokumentation einer Unterrichtsstunde](https://github.com/datenklaus-app/datenklaus_webapp/wiki/Dokumentation-eines-Lernszenarios-bzw.-Unterrichtsstunde) bzw. eines Lernszenarios im Rahmen eines Workshops
+* #### [Dokumentation einer Unterrichtsstunde](https://github.com/datenklaus-app/datenklaus_webapp/wiki/Dokumentation-eines-Lernszenarios-bzw.-Unterrichtsstunde) bzw. eines Lernszenarios im Rahmen eines Workshops
 
 #### Zu den Modulen:
 - [(Zuviel) Zeit im Internet verbringen](https://github.com/datenklaus-app/datenklaus_webapp/wiki/Modul:-(Zu-viel)-Zeit-im-Internet-verbringen)
