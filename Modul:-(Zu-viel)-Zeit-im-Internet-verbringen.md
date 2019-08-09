@@ -11,15 +11,16 @@
 99% der 14 bis 24-jährigen sind täglich im Internet(1) - ob mit dem Smartphone, am Tablet oder Rechner - alle sind online, aus den unterschiedlichsten Gründen: Ein Video auf Youtube anschauen, mal eben durch Instagram oder tiktok scrollen, über einen Messengerdienst mit Freunden chatten oder einfach nur auf Wikipedia etwas nachlesen. Wir nutzen das Internet, um Zugang zu Informationen zu erhalten und verschiedene Dienstleistungen (wie z.B. Webseiten oder Apps) verwenden zu können. Doch ist es oftmals ein schmaler Grad zwischen einer hilfreichen Technologie, die unser Leben erleichtern kann, und einer gleichzeitigen Abhängigkeit  - so befürchten zwei Drittel der Befragten "internetsüchtig" zu sein (ebd). 
 
 *Grafik Angst vor Internetsucht (tba)*
+
 *Klick: Weiter*
 
 #### 2. Karte: Text 
-Neben der gefürchteten Abhängigkeit spielt bei Jugendlichen noch etwas anderes eine wichtige Rolle, nämlich mangelnde Aufklärung im Hinblick auf die Chancen und Risiken bei der Nutzung internetbasierter Dienstleistungen und Geräte: 69% der Befragten gaben an, in der Schule nicht zufriedenstellend Wissen vermittelt zu bekommen, das ihnen einen soueränen Umgang ermöglichen würde. Wir wollen das nun, gemeinsam mit euch, ändern! :)
+Neben der gefürchteten Abhängigkeit spielt bei Jugendlichen noch etwas anderes eine wichtige Rolle, nämlich mangelnde Aufklärung im Hinblick auf die Chancen und Gefahren bei der Nutzung internetbasierter Dienstleistungen und Geräte: 69% der Befragten gaben an, in der Schule nicht zufriedenstellend Wissen vermittelt zu bekommen, das ihnen einen soueränen Umgang ermöglichen würde. Wir wollen das nun, gemeinsam mit euch, ändern! :)
 
 *Klick: Zurück/Weiter*
 
 #### 3. Karte: Text / Hinführung zum Fragebogen
-Bevor wir uns aber in die Welt des Datenklaus begeben, um uns praktisches Internet-Wissen anzueignen, wollen wir von dir bzw. euch wissen, wie ihr das Internet nutzt und wie ihr zu eurem Nutzungsverhalten steht. Eure Angaben werden anonymisiert verarbeitet und dienen später als Grundlage für eine gemeinsame Diskussion im Klassenplenum (?). 
+Bevor wir uns aber in die Welt des Datenklaus begeben, um uns praktisches Internet-Wissen anzueignen, wollen wir von dir bzw. euch wissen, wie ihr das Internet nutzt und wie ihr zu eurem Nutzungsverhalten steht. Die Angaben werden anonymisiert verarbeitet und dienen später als Grundlage für eine gemeinsame Diskussion im Klassenplenum (?). 
 
 *Klick: Zurück/Weiter*
 
@@ -27,19 +28,54 @@ _______
 Quelle:
 
 (1) DIVSI U25-Studie: Euphorie war gestern. Die "Generation Internet" zwischen Glück und Abhängigkeit (2018), S. 12
-- ausgewählte Ergebnisse der Studie ["DIVSI U25-Studie: Euphorie war gestern" (2018)](https://www.bmfsfj.de/bmfsfj/neue-studie-zur--generation-internet--vorgestellt/130738)
+[DIVSI U25-Studie: Euphorie war gestern (2018)](https://www.bmfsfj.de/bmfsfj/neue-studie-zur--generation-internet--vorgestellt/130738)
 
 
 ### Abfrage von Parametern bez. Nutzungsverhalten
-- 
+*unter Vorbehalten*
+*Ziel*: Sensibilisierung bzw. erste Reflexion über eigenes Nutzungsverhalten bzw. Nutzung digitaler Dienste 
+
+#### Karte Frage 1
+Wie häufig bist du online (am Smartphone, Tablet oder Rechner) oder verwendest eine App (keine Spiel-App)? 
+- mehrmals täglich
+- einmal am Tag
+- mehrmals die Woche
+- einmal die Woche
+- seltener
+
+#### Karte Frage 2
+Welches Gerät nutzt du für einen Zugang zum Internet? (Mehrfachnennungen möglich)
+- Smartphone
+- Tablet
+- Laptop
+- Pc/Rechner 
+- Smartwatch
+
+#### Karte Frage 3
+Wofür nutzt du das Internet? (ist die wichtig?)
+- Zum Chatten mit Familie und Freund*innen
+- Um Informationen und Nachrichten zu erhalten
+- etc.
+
+#### Weitere mögliche Fragen:
+Wie viel Zeit verbringt ihr mit diesen Geräten am Tag? 
+- Art der Nutzung: Unterhaltung (Spiele, Youtube), Chatten (Messenger), Informationen (Nachrichten, Wikipedia)
+- Dauer der Nutzung: wieviel Zeit auf welchen Plattformen (grobe Angabe, mit weiterführendem Hinweis: Kann ich im Gerät nachschauen, wieviel Zeit ich wo verbringe? geht bei iPhone, denke Android auch? Jeweils für beide Systeme Informationen bereitstellen -> mit Link auf Eintrag im Glossar/Lexikon)
+
 
 ### Erläuterungen 
+
 - Warum verbringen wir oftmals mehr Zeit im Internet oder am Smartphone/Tablet, als wir eigentlich wollen?
 
+UX/Design: Dienstleistungen wie Apps oder Plattformen werden so gestaltet, dass man möglichst viel Zeit auf oder mit ihnen verbringt. So kann man z.B. auf Facebook oder Instagram ewig weiterscrollen, ohne an ein "Ende" zu kommen, denn uns werden immer neue Beiträge angezeigt. Und auch auf Youtube gibt es die Funktion "Autoplay", so dass nach Beenden eines Videos direkt das nächste abgespielt wird. 
+Wir müssen uns bewusst dazu entscheiden, die Website oder das Programm zu schließen/verlassen. Das kann schwierig sein, wenn man gedankenverloren auf den Bildschirm starrt :) 
+Deshalb merke dir: Du hast die Entscheidung darüber, wieviel Zeit zu etwas widmen möchtest. Wenn du genervt von deinem Nutzungsverhalten sein solltest: Mach dir bewusst, dass du die immer Wahl hast und schalte ab! 
 
+*Quelle?*
+
+______
 
 # Start (Links führen zum Git der Uni Leipzig!)
-
 
 #### Frage 1: Hast du schon einmal zu viel Zeit im Internet verbracht? 
 
