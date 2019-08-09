@@ -8,7 +8,7 @@ Hier befindet sich der inhaltliche Teil der App "Datenklaus".
 - [(Zuviel) Zeit im Internet verbringen](https://github.com/datenklaus-app/datenklaus_webapp/wiki/Modul:-(Zu-viel)-Zeit-im-Internet-verbringen)
 - [Wie funktioniert das Internet?](https://github.com/datenklaus-app/datenklaus_webapp/wiki/Modul:-Wie-funktioniert-das-Internet%3F)
 - [Trackingmethoden und Gegenmaßnahmen](https://github.com/datenklaus-app/datenklaus_webapp/wiki/Modul:-Trackingmethoden-und-Gegenma%C3%9Fnahmen)
-- [sicheres Passwort](https://github.com/datenklaus-app/datenklaus_webapp/wiki/Modul:-Sicheres-Passwort-Diceware-Game)
+- [Sicheres Passwort](https://github.com/datenklaus-app/datenklaus_webapp/wiki/Modul:-Sicheres-Passwort-Diceware-Game)
 
 #### - Nutzungshandbuch für Gatekeeper*innen (tba)
 
