@@ -6,11 +6,11 @@ Hier befindet sich der inhaltliche Teil der App "Datenklaus".
 
 * #### Nutzungshandbuch für Gatekeeper*innen (tba)
 
-* #### [Glossar/Lexikon](https://github.com/datenklaus-app/datenklaus_webapp/wiki/Glossar-Lexikon)
+* #### [Glossar/Lexikon](Glossar-Lexikon)
 
 
 #### Zu den Modulen:
-- [(Zuviel) Zeit im Internet verbringen](https://github.com/datenklaus-app/datenklaus_webapp/wiki/Modul:-(Zu-viel)-Zeit-im-Internet-verbringen)
-- [Wie funktioniert das Internet?](https://github.com/datenklaus-app/datenklaus_webapp/wiki/Modul:-Wie-funktioniert-das-Internet%3F)
-- [Trackingmethoden und Gegenmaßnahmen](https://github.com/datenklaus-app/datenklaus_webapp/wiki/Modul:-Trackingmethoden-und-Gegenma%C3%9Fnahmen)
-- [Sicheres Passwort](https://github.com/datenklaus-app/datenklaus_webapp/wiki/Modul:-Sicheres-Passwort-Diceware-Game)
+- [(Zuviel) Zeit im Internet verbringen](Modul:-(Zu-viel)-Zeit-im-Internet-verbringen)
+- [Wie funktioniert das Internet?](Modul:-Wie-funktioniert-das-Internet%3F)
+- [Trackingmethoden und Gegenmaßnahmen](Modul:-Trackingmethoden-und-Gegenmaßnahmen)
+- [Sicheres Passwort](Modul:-Sicheres-Passwort-Diceware-Game)
