@@ -14,7 +14,7 @@ P
 Vertrauen gegenüber Autoritäten oder auch (angeblichen) Freunden spielt hier eine große Rolle - denn dies wird oftmals ausgenutzt, um das gewünschte Zielt zu erreichen: Die Herausgabe oder den Zugriff auf Daten. 
 
 Mögliche Beispiele von Social Engineering:
-- Jemand gibt sich (z.B. am Telefon) fälschlicherweise als Vorgesetzte+r oder Techniker+in aus und drängt auf die Herausgabe wichtiger Informationen, um angeblich einer  Arbeit nachgehen zu können. Gerade in größeren Unternehmen mit einer hierarchischen Struktur ist die Chance hoch, dass ein&ast;e 
+- Jemand gibt sich (z.B. am Telefon) fälschlicherweise als Vorgesetzte\*r oder Techniker\*in aus und drängt auf die Herausgabe wichtiger Informationen, um angeblich einer  Arbeit nachgehen zu können. Gerade in größeren Unternehmen mit einer hierarchischen Struktur ist die Chance hoch, dass ein&ast;e 
 
 
 #### Passwort-Manager
