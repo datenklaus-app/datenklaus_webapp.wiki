@@ -13,6 +13,7 @@ Hier befindet sich der inhaltliche Teil der App "Datenklaus".
 - [(Zuviel) Zeit im Internet verbringen](Modul:-(Zu-viel)-Zeit-im-Internet-verbringen)
 - [Wie funktioniert das Internet?](Modul:-Wie-funktioniert-das-Internet%3F)
 - [Trackingmethoden und Gegenmaßnahmen](Modul:-Trackingmethoden-und-Gegenmaßnahmen)
-- [Sicheres Passwort](Modul:-Sicheres-Passwort-Diceware-Game)
 - Profibildung und persönliche Daten
+- [Sicheres Passwort](Modul:-Sicheres-Passwort-Diceware-Game)
+
 
