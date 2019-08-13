@@ -4,6 +4,7 @@ Das Lexikon ist alphabetisch sortiert.
 
 S
 - Social Engineering
+
 P
 - Passwort-Manager
 - Phishing 
@@ -15,9 +16,10 @@ Vertrauen gegenüber Autoritäten oder auch (angeblichen) Freunden spielt hier e
 
 Mögliche Beispiele von Social Engineering:
 - Jemand gibt sich (z.B. am Telefon) fälschlicherweise als Vorgesetzte\*r oder Techniker\*in aus und drängt auf die Herausgabe wichtiger Informationen, um einer angeblich dringenden Arbeit nachgehen zu können. Opfer können Privatpersonen, aber auch Unternehmen oder Organisationen sein. 
-- Phishing-Mails: Haben vermutlich alle Menschen mit einem E-Mail-Account einmal erhalten und sind gerade für unerfahrene oder unaufgeklärte Internetnutzer\*innen schwer zu erkennen. Ausführliche Informationen zum Thema Phishing erhältst du *hier*. 
+- Phishing-Mails: Haben vermutlich alle Menschen mit einem E-Mail-Account einmal erhalten und sind gerade für unerfahrene oder unaufgeklärte Internetnutzer\*innen schwer zu erkennen. Ausführliche Informationen zum Thema Phishing erhältst du [*hier*](https://github.com/datenklaus-app/datenklaus_webapp/wiki/Lexikon#phishing). 
 
 Siehe auch: https://de.wikipedia.org/wiki/Social_Engineering_(Sicherheit) 
 
-#### Passwort-Manager
-#### Phishing
+#### Karte Passwort-Manager
+#### Karte Phishing
+
