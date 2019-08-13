@@ -11,6 +11,14 @@ S
 
 #### Karte Passwort-Manager
 #### Karte Phishing
+
+Als Phishing (nach engl. "fishing" - angeln) bezeichnet man den Versuch, durch offizell aussehende E-Mails Zielpersonen zur Herausgabe von persönlichen Daten oder Passwörtern zu bewegen. Meistens werden hierfür ähnlich oder gleich aussehende Logos, Namen oder gar E-Mail-Adressen verwendet, was es erschwert, eine solche Mail auf den ersten Blick als Fake zu erkennen. Darauf musst du achten:
+- Die meisten Anbieter von Web-Dienstleistungen wie Social Media Plattformen, Onlineshops aber auch Onlinebanking-Portale werden dich nicht ohne Anlass um die Herausgabe von persönlichen Informationen bitten. Solltest du eine solche E-Mail bekommen, ohne dass du z.B. ein neues Passwort angefordert hast, weil du dein altes vergessen hast, ist Vorsicht geboten. Lösche diese Mails ohne auf interne Links zu klicken oder Anhänge zu öffnen - Schadsoftware könnte enthalten sein. 
+- Überprüfe enthaltene Links mit einem Mouse-over! Der Link wird dir unten Links im Browserfenster oder neben dem Curser angezeigt - so kannst du die Adresse des Links überprüfen, ohne ihn anklicken und damit aufrufen zu müssen. 
+- Ist dir die Herkunft einer Mail unbekannt oder der Grund der Zustellung schleierhaft, kannst du den Absender überprüfen. Kleine Rechtschreibfehler, Satzzeichen oder sich ähnlich lesende Worte werden gerne verwendet, um unaufmerksame Empfänger&ast;innen auszutricksen. 
+
+Weitere Hinweise zur Überprüfung von potentiellen Phishing-Mails inklusive Test, ob du eine solche auch erkennst, findest du hier: https://phishingquiz.withgoogle.com/ 
+
 #### Karte Social Engineering 
 
 *Social Engineering* (oder auch *Social Hacking*) kann im Bereich der Datensicherheit zu einem ernsthaften Problem werden. Durch die gezielte Annäherung an eine Person erhofft man sich einen Zugang zu geschützten Daten oder Informationen. Denn Menschen sind, ebenso wie technische Systeme, nicht perfekt: Sie sind manipulierbar und machen Fehler. 
