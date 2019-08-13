@@ -1,6 +1,6 @@
 # Wilkommen im Datenklaus Wiki!
 
-Hier befindet sich der inhaltliche Teil der App "Datenklaus". 
+Hier findet sich der Content der App "Datenklaus".
 
 * #### [Dokumentation einer Unterrichtsstunde](Dokumentation-eines-Lernszenarios-bzw.-Unterrichtsstunde) bzw. eines Lernszenarios im Rahmen eines Workshops
 
