@@ -6,7 +6,7 @@ Hier befindet sich der inhaltliche Teil der App "Datenklaus".
 
 * #### Nutzungshandbuch für Gatekeeper*innen (tba)
 
-* #### [Glossar/Lexikon](Glossar-Lexikon)
+* #### [Lexikon](https://github.com/datenklaus-app/datenklaus_webapp/wiki/Lexikon)
 
 
 #### Zu den Modulen:
