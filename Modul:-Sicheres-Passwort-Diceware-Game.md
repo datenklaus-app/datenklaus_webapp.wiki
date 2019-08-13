@@ -1,11 +1,6 @@
-## Sicheres Passwort 
-
-#### Karte: Modultitelkarte "Roboterwürfelmagier" von Simon
-*Klick: Start* 
-
 #### Karte: Text / Hinführung zum Spiel
 
-Ein sicheres Passwort muss, entgegen der allgemeinen Auffassung, nicht zwingend so kompliziert sein, dass du es dir nicht merken kannst. Verabschiede dich von verzwickten Zahlen-, Großbuchstaben- und Zeichen-Kombinationen, denn wir zeigen und erklären dir ein Spiel, bei dem du ein sicheres Passwort erstellst, dass du dir sogar - mithilfe einer Eselsbrücke - super merken kannst! 
+Ein sicheres Passwort muss, entgegen der allgemeinen Auffassung, nicht zwingend so kompliziert sein, dass du es dir nicht merken kannst. Verabschiede dich von verzwickten Zahlen-, Großbuchstaben- und Zeichen-Kombinationen, denn wir zeigen und erklären dir ein Spiel, bei dem du ein sicheres Passwort erstellst, dass du dir sogar - mithilfe einer Eselsbrücke - leichter merken kannst!
 
 *Klick: Weiter*
 
@@ -13,8 +8,8 @@ Ein sicheres Passwort muss, entgegen der allgemeinen Auffassung, nicht zwingend 
 
 *kleine Grafik mit Würfeln*
 
-Für die Generierung eines sicheren Passworts ist vor allem eins wichtig: Der Zufall. Und wie du vielleicht weißt, ist das Ergebnis eines ungezinkten (d.h. nicht manipulierten) Würfelwurfs immer zufällig - denn es steht zu Beginn nicht fest, wieviele Augen zu sehen sein werden. Diesen Zufall machen wir uns zunutze. 
-Mithilfe von fünf Würfeln und einer langen Wortliste können wir uns ans Werk machen. In der Liste findest du alle würfelbaren Zahlenkombinationen (wir haben nachgezählt: 7776) und hinter diesen jeweils ein Wort. Du würfelst also fünf Würfel - heraus kommt eine zufällige Zahlenkombination, die für ein bestimmtes Wort steht, das du dir notierst. Das Ganze wiederholst du fünfmal und am Ende hast du fünf zufällig gewürfelte Wörter, die dein neues Passwort ergeben! 
+Für das Erstellen eines sicheren Passworts ist vor allem eins wichtig: Der Zufall. Und wie du vielleicht weißt, ist das Ergebnis eines ungezinkten (d.h. nicht manipulierten) Würfelwurfs immer zufällig - denn es steht nicht zu Beginn fest, wieviele Augen angezeigt werden. Diesen Zufall machen wir uns hier zunutze. 
+Mithilfe von fünf Würfeln und einer langen Wortliste können wir uns ans Werk machen. In der Liste findest du alle würfelbaren Zahlenkombinationen (wir haben nachgezählt: 7776). Du würfelst also fünf Würfel - heraus kommt eine zufällige Zahlenkombination, die für ein bestimmtes Wort steht, das du dir notierst. Das Ganze wiederholst du fünfmal und am Ende hast du fünf zufällig gewürfelte Wörter, eine sogenannte Passphrase, die du als Passwort verwenden kannst. 
 
 *Klick: Start Diceware-Spiel*
 
@@ -22,26 +17,31 @@ Mithilfe von fünf Würfeln und einer langen Wortliste können wir uns ans Werk 
 
 Was du brauchst: 
 - Fünf Würfel (und evtl. einen Becher)
-- Stift und Zettel
 
 - Falls das Spiel außerhalb von Datenklaus gespielt wird: Die in der App verwendete Wortliste findet sich auch [hier](http://world.std.com/%7Ereinhold/diceware_german.txt). 
+- Stift und Zettel 
 
 **So gehst du vor:**
 
 1. Du nimmst fünf Würfel und wirfst diese - alle Würfel auf einmal, oder jeden Wurf einzeln, wie es dir beliebt. 
-2. Die Zahlenkombination, die durch die Augen der einzelnen Würfel angezeigt wird, notierst du entweder auf Papier und durchsuchst manuell die Zahlenkombi-Wortliste oder trägst sie auf der nächsten Seite in das Eingabefeld ein, denn wir nehmen dir die Suche ab und zeigen das passende Wort für die eingegebene Zahlenkombination an. Das Wort notierst du dir auf einem Papier. 
+2. Die Zahlenkombination, die durch die Augen der einzelnen Würfel angezeigt wird, notierst du entweder auf Papier, durchsuchst manuell die Zahlenkombi-Wortliste und schreibst das zugehörige Wort auf. 
+*Oder* du trägst dein Würfelergebnis auf der nächsten Seite in das Eingabefeld ein, denn wir nehmen dir die Suche ab und zeigen das passende Wort für die eingegebene Kombination an. 
 3. Diesen Vorgang - Würfeln, Zahlenkombi eingeben, Wort raussuchen und aufschreiben - wiederholst du nun mindestens fünfmal. 
-4. Du hast nun eine, aus mindestens fünf Worten bestehende, "Passphrase". Mithilfe einer Eselsbrücke kannst du versuchen, einen merkbaren Satz zu bilden und somit dein neues Passwort besser behalten. 
-5. Sollte dir ein Wort unbekannt sein oder nicht gefallen, würfel einfach nochmal. Es ist jedoch wichtig, dass der Zufall die Zahlenkombi und somit das Wort bestimmt - Lieblingswort aussuchen gilt leider als Schummeln und wird vom Datenklaus bestraft! 
+4. Du hast nun eine, aus mindestens fünf Worten bestehende, "Passphrase". Mithilfe einer Eselsbrücke kannst du versuchen, einen merkbaren Satz zu bilden und dir dadurch dein neues Passwort besser merken. 
+5. Sollte dir ein Wort unbekannt sein oder nicht gefallen, würfle einfach nochmal. Es ist jedoch wichtig, dass der Zufall die Zahlenkombi und somit das Wort bestimmt - Lieblingswort aussuchen gilt leider als Schummeln und wird vom Datenklaus bestraft! 
 6. Falls die Verwendung eines Sonderzeichens, eines Großbuchstabens oder einer Zahl für das Passwort vorgegeben ist, fügst du einfach an einer beliebigen Stelle etwas ein. Lieblingszahlen und -zeichen sind hier erlaubt :)
 
+*Weiter zum Eingabefeld*
 
-#### Karte: Eingabefeld Würfelkombination und Wortsuche
+#### Karte Eingabefeld/Würfelergebnisse 
 
-#### Karte: Begründung für Diceware-Passwort (tba)
- 
-- Social Engineering 
-- Länge
-- leichter merkbar 
+Kurzerklärung:
 
-#### Karte: Passwort-Manager (tba)
+1. Werfe fünf Würfel und gebe das Ergebnis in das untenstehende Eingabefeld ein. 
+2. Wiederhole diesen Vorgang bis du fünf unterschiedliche Wörter - deine Passphrase - angezeigt bekommst. 
+3. Dein neues, sicheres Passwort ist nun bereit für die weitere Verwendung! 
+
+#### Karte: Warum Diceware? (tba)
+
+Durch das Zufallsprinzip der Methode und die Länge der Passphrase wird sichergestellt, dass dein Passwort nicht so leicht zu erraten oder (technisch) einfach zu knacken ist. Das Problem bei selbstgewählten Passwörtern ist zudem oft, dass sie aus persönlichen Informationen zusammengesetzt sein können, sei es z.B. dein Geburtsdatum, der Name deines Haustieres oder dein Lieblingsgericht. Diese Informationen sind für Außenstehende, die dein Passwort wollen, leicht zugänglich und stellen im Bereich der Datensicherheit ein großes Problem dar, siehe hierzu auch unseren Lexikoneintrag zum Thema *Social Engineering*. 
+Zusätzlich empfehlen wir dir die Nutzung eines *Passwort-Managers* und die von dir gewürfelte Passphrase als Masterpasswort für den Manager zu verwenden. Mehr Hinweise und Empfehlungen zur Verwendung eines Passwort-Managers findest du *hier*.
