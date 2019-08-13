@@ -18,12 +18,13 @@ Mithilfe von fünf Würfeln und einer langen Wortliste können wir uns ans Werk 
 Was du brauchst: 
 - Fünf Würfel (und evtl. einen Becher)
 
-- Falls das Spiel außerhalb von Datenklaus gespielt wird: Die in der App verwendete Wortliste findet sich auch [hier](http://world.std.com/%7Ereinhold/diceware_german.txt). 
+Falls das Spiel außerhalb von Datenklaus gespielt wird: 
+- Die in der App verwendete Wortliste findet sich auch [hier](http://world.std.com/%7Ereinhold/diceware_german.txt). 
 - Stift und Zettel 
 
 **So gehst du vor:**
 
-1. Du nimmst fünf Würfel und wirfst diese - alle Würfel auf einmal, oder jeden Wurf einzeln, wie es dir beliebt. 
+1. Stelle sicher, dass du alleine bist. Dann nimmst du fünf Würfel und wirfst diese - alle Würfel auf einmal, oder jeden Wurf einzeln, wie es dir beliebt. 
 2. Die Zahlenkombination, die durch die Augen der einzelnen Würfel angezeigt wird, notierst du entweder auf Papier, durchsuchst manuell die Zahlenkombi-Wortliste und schreibst das zugehörige Wort auf. 
 *Oder* du trägst dein Würfelergebnis auf der nächsten Seite in das Eingabefeld ein, denn wir nehmen dir die Suche ab und zeigen das passende Wort für die eingegebene Kombination an. 
 3. Diesen Vorgang - Würfeln, Zahlenkombi eingeben, Wort raussuchen und aufschreiben - wiederholst du nun mindestens fünfmal. 
@@ -43,5 +44,5 @@ Kurzerklärung:
 
 #### Karte: Warum Diceware? (tba)
 
-Durch das Zufallsprinzip der Methode und die Länge der Passphrase wird sichergestellt, dass dein Passwort nicht so leicht zu erraten oder (technisch) einfach zu knacken ist. Das Problem bei selbstgewählten Passwörtern ist zudem oft, dass sie aus persönlichen Informationen zusammengesetzt sein können, sei es z.B. dein Geburtsdatum, der Name deines Haustieres oder dein Lieblingsgericht. Diese Informationen sind für Außenstehende, die dein Passwort wollen, leicht zugänglich und stellen im Bereich der Datensicherheit ein großes Problem dar, siehe hierzu auch unseren Lexikoneintrag zum Thema *Social Engineering*. 
-Zusätzlich empfehlen wir dir die Nutzung eines *Passwort-Managers* und die von dir gewürfelte Passphrase als Masterpasswort für den Manager zu verwenden. Mehr Hinweise und Empfehlungen zur Verwendung eines Passwort-Managers findest du *hier*.
+Durch das Zufallsprinzip der Methode und die Länge der Passphrase wird sichergestellt, dass dein Passwort nicht so leicht zu erraten oder (technisch) einfach zu knacken ist. Das Problem bei selbstgewählten Passwörtern ist zudem oft, dass sie aus persönlichen Informationen zusammengesetzt sind, sei es z.B. dein Geburtsdatum, der Name deines Haustieres oder dein Lieblingsgericht. Diese Informationen sind für Außenstehende, die dein Passwort wollen, leicht zugänglich und stellen im Bereich der Datensicherheit ein großes Problem dar, siehe hierzu auch unseren Lexikoneintrag zum Thema *Social Engineering*. 
+Zusätzlich empfehlen wir dir die Nutzung eines *Passwort-Managers*. Die von dir gewürfelte Passphrase kannst du als Masterpasswort verwenden. Mehr Hinweise und Empfehlungen zur Verwendung eines Passwort-Managers findest du *hier*.
