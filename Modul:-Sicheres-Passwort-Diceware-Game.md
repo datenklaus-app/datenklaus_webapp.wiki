@@ -32,6 +32,8 @@ Falls das Spiel außerhalb von Datenklaus gespielt wird:
 5. Sollte dir ein Wort unbekannt sein oder nicht gefallen, würfle einfach nochmal. Es ist jedoch wichtig, dass der Zufall die Zahlenkombi und somit das Wort bestimmt - Lieblingswort aussuchen gilt leider als Schummeln und wird vom Datenklaus bestraft! 
 6. Falls die Verwendung eines Sonderzeichens, eines Großbuchstabens oder einer Zahl für das Passwort vorgegeben ist, fügst du einfach an einer beliebigen Stelle etwas ein. Lieblingszahlen und -zeichen sind hier erlaubt :)
 
+Übrigens: Es ist nicht verboten, die Passphrase auf einem Papier zu notieren und an einem sicheren Ort, von dem nur du weißt, aufzubewahren.
+
 *Weiter zum Eingabefeld*
 
 #### Karte Eingabefeld/Würfelergebnisse 
