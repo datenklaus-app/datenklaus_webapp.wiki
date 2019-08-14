@@ -11,6 +11,11 @@
 - Bild xyz:  (xzy mit Eistüte und verschmiertem Gesicht/ non-human: verschmierte "Fressluke" 👽)
 
 *Klick: Weiter*
+Sketches Passwort
+![sketch_passwort1](https://raw.githubusercontent.com/datenklaus-app/sketches/master/sketch_passwort1.jpg)
+![sketch_passwort2](https://raw.githubusercontent.com/datenklaus-app/sketches/master/sketch_passwort2.jpg)
+![sketch_passwort3](https://raw.githubusercontent.com/datenklaus-app/sketches/master/sketch_passwort3.jpg)
+![sketch_passwort4](https://raw.githubusercontent.com/datenklaus-app/sketches/master/sketch_passwort4.jpg)
 
 #### Karte: Text mit Bild / Spielprinzip
 
