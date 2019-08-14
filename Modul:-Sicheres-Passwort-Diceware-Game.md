@@ -6,9 +6,9 @@
 - Robotermagier/Erzähler: "Das ist xyz. xyz mag/liebt... \*insert 3 random objects/names/etc Bsp hier: EIS*. (Bild von xyz und jeweils ein Bild vom bestimmten Objekt in neuen "Kästchen")
 - Robotermagier: Wenn du xyz nun bittest, ein zufällig gewähltes Wort zu wählen, ist die Wahrscheinlichkeit sehr hoch, dass sie... 
 - neues Bild: Bild von xyz mit Sprechblase "EIS!" ... sagt - einfach weil sie immerzu an Eis denken muss! 
-- Robotermagier: Und deshalb fällt es xyz schwer, ein Wort wirklich zufällig zu wählen, ebenso wie allen Anderen auch. Das kann gerade bei Passwörtern zu einem Risiko werden, weil sie dann einfacher zu erraten sind, wenn man weiß, wen oder was eine Person mag. 
+- Robotermagier: Und deshalb fällt es xyz schwer, ein Wort wirklich zufällig zu wählen, ebenso wie allen Anderen auch. Das kann bei der Wahl eines Passwortes zu einem Risiko werden, weil es einfacher zu erraten ist, wenn man weiß, wen oder was eine Person mag. 
 - Robotermagier: Deshalb zeigen wir dir nun, wie es Dir gelingen kann, Wörter zufällig auszuwählen und Du dir ein neues, sicheres Passwort erstellen kannst! 
-- Bild xyz: EIS! 
+- Bild xyz: EIS! (xzy mit Eistüte und verschmiertem Gesicht/ non-human: Fressluke)
 
 *Klick: Weiter*
 
