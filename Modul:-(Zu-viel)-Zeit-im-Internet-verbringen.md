@@ -10,7 +10,7 @@
 - Textliche Grundlage für Comic (siehe Skizze):
 99% der 14 bis 24-jährigen sind täglich im Internet(1) - ob mit dem Smartphone, am Tablet oder Rechner - alle sind online, aus den unterschiedlichsten Gründen: Ein Video auf Youtube anschauen, mal eben durch Instagram oder tiktok scrollen, über einen Messengerdienst mit Freunden chatten oder einfach nur etwas auf Wikipedia nachlesen. Wir nutzen das Internet, um Zugang zu Informationen zu erhalten und verschiedene Dienstleistungen (wie z.B. Webseiten oder Apps) verwenden zu können. 
 Doch ist es oftmals ein schmaler Grad zwischen einer hilfreichen Technologie, die unser Leben erleichtern kann, und einer gleichzeitigen Abhängigkeit  - so befürchten zwei Drittel der Befragten "internetsüchtig" zu sein (ebd). 
-* weitere Befürchtungen im Hinblick auf Internetnutzung: 
+* weitere Befürchtungen im Hinblick auf Internetnutzung als Ergänzung zum Problem "Internetsucht" aus Studie (tba bei Bedarf)
 
 (*Grafik Angst vor Internetsucht (tba)*)
 
