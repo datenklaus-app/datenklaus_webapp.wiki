@@ -12,6 +12,9 @@
 Doch ist es oftmals ein schmaler Grad zwischen einer hilfreichen Technologie, die unser Leben erleichtern kann, und einer gleichzeitigen Abhängigkeit  - so befürchten zwei Drittel der Befragten "internetsüchtig" zu sein (ebd). 
 * weitere Befürchtungen im Hinblick auf Internetnutzung als Ergänzung zum Problem "Internetsucht" aus Studie (tba bei Bedarf)
 
+Sketch
+![](https://raw.githubusercontent.com/datenklaus-app/sketches/master/sketch_internetzeit.JPG)
+
 (*Grafik Angst vor Internetsucht (tba)*)
 
 *Klick: Weiter*
