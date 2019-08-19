@@ -8,7 +8,7 @@ Es ist nicht immer notwendig zu wissen, wie etwas funktioniert, wenn man es verw
 
 Und das führt uns zur ersten und wichtigsten Regel des Internets:
 
-1. **Bei der Internetnutzung werden Daten verarbeitet. Immer! **
+1. **Bei der Internetnutzung werden Daten verarbeitet. Immer!**
 
 Um was für Daten es sich hierbei handelt wirst du nach Abschluss der Internet-Basics erfahren.
 
