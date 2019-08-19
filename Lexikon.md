@@ -1,15 +1,41 @@
 Das Lexikon ist alphabetisch sortiert. 
 
 #### ABC-Menü
+B
+- Big Data 
+
+D
+- Daten 
+- Datenschutz
+- Datensicherheit
+
+H
+- http(s)
+
+I 
+- Internet of Things
 
 P
 - Passwort-Manager
-- Phishing 
+- Phishing ✅ 
+
+Q
+- Quellcode
 
 S
-- Social Engineering
+- Social Engineering ✅ 
 
+W
+- WLAN
+
+#### Big Data
+#### Daten(-pakete)
+#### Datenschutz
+#### Datensicherheit
+#### http(s) Hypertext Transfer Protocol (Secure)
+#### Internet of Things
 #### Karte Passwort-Manager
+
 #### Karte Phishing
 
 Als Phishing (nach engl. "fishing" - angeln) bezeichnet man den Versuch, durch offizell aussehende E-Mails Zielpersonen zur Herausgabe von persönlichen Daten oder Passwörtern zu bewegen. Meistens werden hierfür ähnlich oder gleich aussehende Logos, Namen oder gar E-Mail-Adressen verwendet, was es erschwert, eine solche Mail auf den ersten Blick als Fake zu erkennen. Darauf musst du achten:
@@ -18,6 +44,8 @@ Als Phishing (nach engl. "fishing" - angeln) bezeichnet man den Versuch, durch o
 - Ist dir die Herkunft einer Mail unbekannt oder der Grund der Zustellung schleierhaft, kannst du den Absender überprüfen. Kleine Rechtschreibfehler, Satzzeichen oder sich ähnlich lesende Worte werden gerne verwendet, um unaufmerksame Empfänger&ast;innen auszutricksen. 
 
 Weitere Hinweise zur Überprüfung von potentiellen Phishing-Mails inklusive Test, ob du eine solche auch erkennst, findest du hier: https://phishingquiz.withgoogle.com/ 
+
+#### Quellcode
 
 #### Karte Social Engineering 
 
@@ -29,3 +57,5 @@ Beispiele von Social Engineering:
 - Phishing-Mails: Haben vermutlich alle Menschen mit einem E-Mail-Account einmal erhalten und sind gerade für unerfahrene oder unaufgeklärte Internetnutzer\*innen schwer zu erkennen. Ausführliche Informationen zum Thema Phishing erhältst du [*hier*](https://github.com/datenklaus-app/datenklaus_webapp/wiki/Lexikon#phishing). 
 
 Siehe auch: https://de.wikipedia.org/wiki/Social_Engineering_(Sicherheit) 
+
+#### WLAN
