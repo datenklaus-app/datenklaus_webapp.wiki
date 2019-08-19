@@ -1,6 +1,6 @@
 #### **Modultitelkarte: Data-Surfer / "Wie funktioniert das Internet?"**
 
-(Erklär-)Grafiken der einzelnen Karten kommen noch :)
+## _**(Erklär-)Grafiken der einzelnen Karten kommen noch :)**_
 
 #### Karte: Hinführung zum Thema
 
