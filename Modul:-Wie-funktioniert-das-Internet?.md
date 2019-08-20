@@ -16,7 +16,7 @@ Um was für Daten es sich hierbei handelt wirst du nach Abschluss der Internet-B
 
 #### Karte: Internet Basics 1 / "INTERNET"
 
-Unter dem Begriff „Internet“ versteht man unzählige Computernetzwerke oder Server, die zu einem großen Verbund zusammengeschlossen sind und zwischen den einzelnen Netzwerken Datenpakete austauschen können. Alle Computer kommunizieren dabei mittels verschiedener Internetprotokolle miteinander. Dadurch wird es möglich online Videos anzuschauen, Nachrichten wie E-Mails oder Messages in sozialen Medien zu versenden. 
+Unter dem Begriff „Internet“ versteht man unzählige Computernetzwerke oder Server, die zu einem großen Verbund zusammengeschlossen sind und zwischen den einzelnen Netzwerken Datenpakete austauschen können. Diese Netzwerke kommunizieren auf der Basis verschiedener Internetprotokolle miteinander.
 
 *Bild: Computernetzwerk "Internet"*
 
