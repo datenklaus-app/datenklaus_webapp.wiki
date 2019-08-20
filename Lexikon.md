@@ -17,7 +17,7 @@ I
 
 M
 - Malware ✅ 
-
+ 
 O
 - Open Educational Resource ✅ 
 - Open Source
@@ -51,6 +51,7 @@ W
 #### Malware
 
 Malware ist die Abkürzung für "Malicious Software", dt. Bösartige Software. In diese Kategorie fallen alle Programme, die auf digitalen Geräten Schaden anrichten können, wie zum Beispiel Viren, Trojaner oder Spyware. Diese Software installiert sich meist "im Anhang" von nicht vertrauenswürdigen Dateien oder von ausgeführten Websiten-Skripten und bleibt unbemerkt im System. Während Viren darauf abzielen, Daten oder die gesamte Festplatte unbrauchbar zu machen, haben andere Arten von Malware andere Ziele: Trojaner kontrollieren unbemerkt PC-Funktionen und können so z.B. Spam-Mails verschicken, ohne dass dies vom Nutzer bemerkt wird. Spyware, zu Deutsch Spionage-Software, greift private und finanzielle Daten des Nutzers ab, um diese zu meist illegalen Zwecken zu missbrauchen (z.B. Personendaten, Kreditkartendaten etc.).
+
 #### Karte Passwort-Manager
 
 #### Karte Phishing
