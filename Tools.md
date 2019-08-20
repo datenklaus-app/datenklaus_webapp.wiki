@@ -1,6 +1,6 @@
 Praktische Tools für den Internetgebrauch und Gegenmaßnahmen bei Tracking
 
-Schema:
+Schema: *(vlt. in Tabellen?)*
 - Name (Überschrift)
 - Wofür?
 - Beschreibung
