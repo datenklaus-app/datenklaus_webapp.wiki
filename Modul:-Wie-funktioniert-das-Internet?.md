@@ -6,7 +6,7 @@
 
 *Warum muss ich wissen, wie das Internet funktioniert?*
 
-Es ist nicht immer notwendig zu wissen, wie etwas funktioniert, wenn man es verwendet: So können dir nur wenige Menschen die Funktionsweise einer Mikrowelle erklären, obwohl sie täglich eine nutzen. Eine Mikrowelle wird jedoch in den meisten Fällen keine Daten verarbeiten, senden oder empfangen und somit potentiell Rückschlüsse auf dein Verhalten liefern können, wie es z.B. bei der Verwendung des Smartphones der Fall ist. Deshalb ist es wichtig, dass du für einen souveränen Umgang mit dem Internet über ein Grundverständnis der Funktionsweise (oder kürzer: Grundwissen) verfügst. 
+Zu wissen, wie etwas funktioniert, ist nicht immer notwendig: So können dir bestimmt nur wenige Menschen die Funktionsweise einer Mikrowelle erklären, obwohl sie täglich eine benutzen. Eine Mikrowelle wird jedoch in den meisten Fällen keine Daten verarbeiten, senden oder empfangen und somit potentiell Rückschlüsse auf dein Verhalten liefern können, wie es z.B. bei der Verwendung des Smartphones der Fall ist. Deshalb ist es wichtig, dass du für einen souveränen Umgang mit dem Internet über ein Grundverständnis der Funktionsweise (oder kürzer: Grundwissen) verfügst. 
 
 Und das führt uns zur ersten und wichtigsten Regel des Internets:
 
@@ -16,7 +16,7 @@ Um was für Daten es sich hierbei handelt wirst du nach Abschluss der Internet-B
 
 #### Karte: Internet Basics 1 / "INTERNET"
 
-Unter dem Begriff „Internet“ versteht man unzählige Computernetzwerke oder Server, die zu einem großen Verbund zusammengeschlossen sind und zwischen den einzelnen Netzwerken Datenpakete austauschen können. Dadurch wird es erst möglich online Videos anzuschauen, Nachrichten wie E-Mails oder Messages in sozialen Medien zu verschicken. 
+Unter dem Begriff „Internet“ versteht man unzählige Computernetzwerke oder Server, die zu einem großen Verbund zusammengeschlossen sind und zwischen den einzelnen Netzwerken Datenpakete austauschen können. Alle Computer kommunizieren dabei mittels verschiedener Internetprotokolle miteinander. Dadurch wird es möglich online Videos anzuschauen, Nachrichten wie E-Mails oder Messages in sozialen Medien zu versenden. 
 
 *Bild: Computernetzwerk "Internet"*
 
