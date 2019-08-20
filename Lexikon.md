@@ -15,6 +15,13 @@ H
 I 
 - Internet of Things
 
+M
+- Malware ✅ 
+
+O
+- Open Educational Resource ✅ 
+- Open Source
+
 P
 - Passwort-Manager
 - Phishing ✅ 
@@ -34,6 +41,16 @@ W
 #### Datensicherheit
 #### http(s) Hypertext Transfer Protocol (Secure)
 #### Internet of Things
+
+#### Open Educational Resource
+
+„Open Educational Resourcs“ (kurz: OER) bedeutet übersetzt „Offen zugängliche Lehrmaterialien“. OER sind unter einer freien Lizenz (siehe auch: Open Source) kostenlos zur Verfügung gestellte, editierbare mediale Inhalte aller Art. Darunter fallen sowohl Text-, als auch Audio- und Videoinhalte, zudem Programme, Tools und Techniken zur Wissenssteigerung. Eine Beispiel-OER, die jeder kennt, ist Wikipedia. Unter jedem Artikel ist die Lizenzgebung eingetragen, die relativ freie Verwendung von Inhalten ermöglicht.
+
+#### Open Source
+
+#### Malware
+
+Malware ist die Abkürzung für "Malicious Software", dt. Bösartige Software. In diese Kategorie fallen alle Programme, die auf digitalen Geräten Schaden anrichten können, wie zum Beispiel Viren, Trojaner oder Spyware. Diese Software installiert sich meist "im Anhang" von nicht vertrauenswürdigen Dateien oder von ausgeführten Websiten-Skripten und bleibt unbemerkt im System. Während Viren darauf abzielen, Daten oder die gesamte Festplatte unbrauchbar zu machen, haben andere Arten von Malware andere Ziele: Trojaner kontrollieren unbemerkt PC-Funktionen und können so z.B. Spam-Mails verschicken, ohne dass dies vom Nutzer bemerkt wird. Spyware, zu Deutsch Spionage-Software, greift private und finanzielle Daten des Nutzers ab, um diese zu meist illegalen Zwecken zu missbrauchen (z.B. Personendaten, Kreditkartendaten etc.).
 #### Karte Passwort-Manager
 
 #### Karte Phishing
