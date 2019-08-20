@@ -8,7 +8,7 @@ Schema: *(vlt. in Tabellen?)*
 - evtl. Installations- bzw. Nutzungshinweise 
 
 #### Lightbeam
-Visualisierung von auf Webseiten eingesetzten Trackingmethoden 
+Visualisierung der auf Webseiten eingesetzten Tracker
 
 - Lightbeam ist ein Browser-Plug-In für Mozilla Firefox, das Cookies auf besuchten Webseiten visualisiert und grafisch aufbereitet. So kannst du genau erforschen, welche Tracker eine Website einsetzt und nach einiger Zeit Verbindungen und Verknüpfungen erkennen.  
 - https://addons.mozilla.org/de/firefox/addon/lightbeam/
