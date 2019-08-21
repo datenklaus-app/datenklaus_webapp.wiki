@@ -42,7 +42,7 @@ Du benötigst also neben einem Gerät auch eine Verbindung zum Gerät. Dies erm�
 
 #### Karte6: Daten - Hinführung
 Du erinnerst dich an die erste Regel des Internets:
-**Bei der Internetnutzung werden Daten verarbeitet. Immer! **
+**Bei der Internetnutzung werden Daten verarbeitet. Immer!**
 
 Für die Internetnutzung ist eine Verarbeitung von Daten notwendig: Mithilfe von Internetprotokollen wird unter anderem eine korrekte Übermittlung und Darstellung der angeforderten Inhalte ermöglicht. Dabei werden verschiedene Informationen zwischen deinem Gerät und dem Server ausgetauscht. Dazu gehören unter anderem:
 
