@@ -4,7 +4,7 @@
 
 *Warum muss ich wissen, wie das Internet funktioniert?*
 
-Zu wissen, wie etwas funktioniert, ist nicht immer notwendig: So können dir bestimmt nur wenige Menschen die Funktionsweise einer Mikrowelle erklären, obwohl sie täglich eine benutzen. Eine Mikrowelle wird jedoch in den meisten Fällen keine Daten verarbeiten, senden oder empfangen und somit potentiell Rückschlüsse auf dein Verhalten liefern können, wie es z.B. bei der Verwendung des Smartphones der Fall ist. Deshalb ist es wichtig, dass du für einen souveränen Umgang mit dem Internet über ein Grundverständnis der Funktionsweise (oder kürzer: Grundwissen) verfügst. 
+Zu wissen, wie eine Technologie funktioniert, ist nicht immer notwendig: So können dir bestimmt nur wenige Menschen die Funktionsweise einer Mikrowelle erklären, obwohl sie täglich eine benutzen. Eine Mikrowelle wird jedoch in den meisten Fällen keine Daten verarbeiten, senden oder empfangen und somit potentiell Rückschlüsse auf dein Verhalten liefern können, wie es z.B. bei der Verwendung des Smartphones der Fall ist. Deshalb ist es wichtig, dass du für einen souveränen Umgang mit dem Internet über ein Grundverständnis der Funktionsweise (oder kürzer: Grundwissen) verfügst. 
 
 Und das führt uns zur ersten und wichtigsten Regel des Internets:
 
@@ -41,16 +41,14 @@ Du benötigst also neben einem Gerät auch eine Verbindung zum Gerät. Dies erm�
 *Animation Bilder Internet 5-8*
 
 #### Karte6: Daten - Hinführung
+Du erinnerst dich an die erste Regel des Internets:
+**Bei der Internetnutzung werden Daten verarbeitet. Immer! **
 
-1. Regel des Internets: **Bei der Internetnutzung werden Daten verarbeitet. Immer! **
-
-Für die Internetnutzung ist eine Verarbeitung von Daten notwendig: Mithilfe verschiedener Internetprotokolle wird eine korrekte Übermittlung und Darstellung der angeforderten Inhalte ermöglicht. Dabei werden verschiedene Informationen zwischen deinem Gerät und dem Server ausgetauscht. Dazu gehören unter anderem:
+Für die Internetnutzung ist eine Verarbeitung von Daten notwendig: Mithilfe von Internetprotokollen wird unter anderem eine korrekte Übermittlung und Darstellung der angeforderten Inhalte ermöglicht. Dabei werden verschiedene Informationen zwischen deinem Gerät und dem Server ausgetauscht. Dazu gehören unter anderem:
 
 - Datum und Uhrzeit der Anfrage
 - deine IP-Adresse (sozusagen dein virtueller Briefkasten) oder bei der Nutzung des Mobilfunknetzes deine IMAI 
-- Geräteinformationen und Browserinformationen
-
-#### Karte7: Übermittlung technischer Daten
+- Geräteinformationen und Browserinformationen, damit sichergestellt werden kann, dass Inhalte korrekt angezeigt werden
 
 Diese Daten werden, gebündelt in sogenannten Datenpaketen, auf ihre Reise durch das Internet zum Zielort geschickt. Jedes internetfähige Gerät, sowie Server oder Rechner hat eine ihm zugewiesene, individuelle Adresse. So wird sichergestellt, dass die Pakete am richtigen Ort ankommen. 
 
