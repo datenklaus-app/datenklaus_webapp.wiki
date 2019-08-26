@@ -52,7 +52,7 @@ Für die Internetnutzung ist eine Verarbeitung von Daten notwendig: Mithilfe von
 
 Diese Daten werden, gebündelt in sogenannten Datenpaketen, auf ihre Reise durch das Internet zum Zielort geschickt. Jedes internetfähige Gerät, sowie Server oder Rechner hat eine ihm zugewiesene, individuelle Adresse. So wird sichergestellt, dass die Pakete am richtigen Ort ankommen. 
 
-Wie aus diesen technischen Daten personalisierte Daten werden können, erfährst du im folgenden Modul "Trackingmethoden". 
+Wie aus diesen technischen Daten personalisierte Daten werden können, erfährst du im Modul "Trackingmethoden". 
 
 *Weiter zum Modul "Trackingmethoden und Gegenmaßnahmen* (nach Freigabe durch Lehrkraft?)
 
