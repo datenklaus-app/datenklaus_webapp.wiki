@@ -16,11 +16,11 @@ D
 
 H
 
-- http(s)
+- http(s) ✅ 
 
 I 
 
-- Internet of Things
+- Internet of Things ("IoT")
 
 M
 
@@ -33,7 +33,6 @@ O
 
 P
 
-- Passwort-Manager
 - Phishing ✅ 
 
 Q
@@ -71,11 +70,16 @@ Ein Browser, oder genauer Webbrowser, ist ein Computerprogramm, das Internet-Web
 
 #### http(s) Hypertext Transfer Protocol (Secure)
 
+http(s) steht für "Hypertext Transfer Protocoll (Secure)". Es ist für die Übertragung von Daten (auf der Anwendungsebene) zwischen Webserver und Webbrowser zuständig, wo es für die Anzeige von Hypertext-Dokumenten, wie zum Beispiel Webseiten, zuständig ist. 
+Das "s" steht für "Secure" und soll für eine abhörsichere (da verschlüsselte) Datenübertragung sorgen.
+
 #### Internet of Things
+
+Unter dem Sammelbegriff "Internet of Things" (dt.: "Internet der Dinge") lassen sich 
 
 #### Open Educational Resource
 
-„Open Educational Resourcs“ (kurz: OER) bedeutet übersetzt „Offen zugängliche Lehrmaterialien“. OER sind unter einer freien Lizenz (siehe auch: Open Source) kostenlos zur Verfügung gestellte, editierbare mediale Inhalte aller Art. Darunter fallen sowohl Text-, als auch Audio- und Videoinhalte, zudem Programme, Tools und Techniken zur Wissenssteigerung. Eine Beispiel-OER, die jeder kennt, ist Wikipedia. Unter jedem Artikel ist die Lizenzgebung eingetragen, die relativ freie Verwendung von Inhalten ermöglicht.
+„Open Educational Resourcs“ (kurz: OER) bedeutet übersetzt „Offen zugängliche Lehrmaterialien“. OER sind unter einer freien Lizenz zur Verfügung gestellte, oftmals editierbare, mediale Inhalte aller Art. Darunter fallen sowohl Text-, als auch Audio- und Videoinhalte, zudem Programme, Tools und Techniken zur Wissenssteigerung. Eine Beispiel-OER, die jeder kennt, ist Wikipedia. Unter jedem Artikel ist die Lizenzgebung eingetragen, die eine relativ freie Verwendung von Inhalten ermöglicht.
 
 #### Open Source
 
