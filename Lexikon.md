@@ -4,7 +4,7 @@ Das Lexikon ist alphabetisch sortiert.
 
 B
 
-- Backbone
+- Backbone ✅ 
 - Big Data 
 - Browser
 
@@ -50,6 +50,8 @@ W
 
 #### Backbone
 
+Als Backbone bezeichnet man die materielle Infrastruktur eines Telekommunikationsnetzwerkes. Das Internet wird gestützt durch sehr leistungsstarke Glasfaserkabel mit einer extrem hohen Datendurchsatzrate, die zwischen einzelnen Netzwerkknoten die Übertragung ermöglichen. Der Knotenpunkt mit der höchsten Datendurchsatzrate der Welt befindet sich in Frankfurt (Knoten DE-CIX). Dort werden 6,8 Terrabyte pro Sekunde verarbeitet (Stand: Februar 2019). Das entspricht ungefähr einem 4500 Stunden (oder 188 Tage) langen Video auf Youtube - und das alles in einer Sekunde! 
+
 #### Big Data
 
 #### Browser
@@ -72,7 +74,7 @@ W
 
 #### Malware
 
-Malware ist die Abkürzung für "Malicious Software", dt. Bösartige Software. In diese Kategorie fallen alle Programme, die auf digitalen Geräten Schaden anrichten können, wie zum Beispiel Viren, Trojaner oder Spyware. Diese Software installiert sich meist "im Anhang" von nicht vertrauenswürdigen Dateien oder von ausgeführten Websiten-Skripten und bleibt unbemerkt im System. Während Viren darauf abzielen, Daten oder die gesamte Festplatte unbrauchbar zu machen, haben andere Arten von Malware andere Ziele: Trojaner kontrollieren unbemerkt PC-Funktionen und können so z.B. Spam-Mails verschicken, ohne dass dies vom Nutzer bemerkt wird. Spyware, zu Deutsch Spionage-Software, greift private und finanzielle Daten des Nutzers ab, um diese zu meist illegalen Zwecken zu missbrauchen (z.B. Personendaten, Kreditkartendaten etc.).
+Malware ist die Abkürzung für "Malicious Software", dt. Bösartige Software. In diese Kategorie fallen alle Programme, die auf digitalen Geräten Schaden anrichten können, wie zum Beispiel Viren, Trojaner oder Spyware. Diese Software installiert sich meist "im Anhang" von nicht vertrauenswürdigen Dateien oder von ausgeführten Webseiten-Skripten und bleibt unbemerkt im System. Während Viren darauf abzielen, Daten oder die gesamte Festplatte unbrauchbar zu machen, haben andere Arten von Malware andere Ziele: Trojaner kontrollieren unbemerkt PC-Funktionen und können so z.B. Spam-Mails verschicken, ohne dass dies vom Nutzer bemerkt wird. Spyware, zu Deutsch Spionage-Software, greift private und finanzielle Daten des Nutzers ab, um diese zu meist illegalen Zwecken zu missbrauchen (z.B. Personendaten, Kreditkartendaten etc.).
 
 #### Karte Passwort-Manager
 
