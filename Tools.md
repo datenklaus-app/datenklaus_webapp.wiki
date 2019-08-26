@@ -17,4 +17,5 @@ Visualisierung der auf Webseiten eingesetzten Tracker
 Weitere Informationen zum Thema Browser-Tracking findest du hier: https://myshadow.org/browser-tracking (englisch!)
 
 #### NoScript
+#### Passwort-Manager
 #### uBlock
