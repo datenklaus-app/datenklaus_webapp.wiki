@@ -5,8 +5,8 @@ Das Lexikon ist alphabetisch sortiert.
 B
 
 - Backbone ✅ 
-- Big Data 
-- Browser
+- Big Data ✅ 
+- Browser ✅ 
 
 D
 
@@ -44,6 +44,9 @@ S
 
 - Social Engineering ✅ 
 
+U
+- URL
+
 W
 
 - WLAN
@@ -54,9 +57,11 @@ Als Backbone bezeichnet man die materielle Infrastruktur eines Telekommunikation
 
 #### Big Data
 
-Unter "Big Data" (dt.: "Massendaten") versteht man riesige Datenmengen, die manuell (also z.B. ohne Rechner) nicht analysiert oder verarbeitet werden könnten. Durch die flächendeckende Internetnutzung und dem Zuwachs an
+Unter "Big Data" (dt.: "Massendaten") versteht man riesige Datenmengen, die manuell (also z.B. ohne Rechner) nur mit unverhältnismäßig hohem Aufwand analysiert oder verarbeitet werden könnten. Durch die flächendeckende Internetnutzung und dem Zuwachs an internetfähigen Geräten (siehe: "IoT") steigt die Menge an Daten immer weiter an. Verschiedene Datensätze, die zum Beispiel das Internetnutzungsverhalten protokollieren (siehe: "Daten"), können zu einer Analyse herangezogen werden, um Vorhersagen über das zukünftige Verhalten einer Nutzer*innengruppe treffen zu können. 
 
 #### Browser
+
+Ein Browser, oder genauer Webbrowser, ist ein Computerprogramm, das Internet-Webseiten darstellbar und somit lesbar macht. Sie sind die Benutzer*innenoberfläche für Webanwendungen, mit der du einzelne Punkte im Netz über eine konkrete Adresse (siehe: "URL") anfragen und anzeigen lassen kannst. 
 
 #### Daten(-pakete)
 
@@ -103,5 +108,7 @@ Beispiele von Social Engineering:
 - Phishing-Mails: Haben vermutlich alle Menschen mit einem E-Mail-Account einmal erhalten und sind gerade für unerfahrene oder unaufgeklärte Internetnutzer\*innen schwer zu erkennen. Ausführliche Informationen zum Thema Phishing erhältst du [*hier*](https://github.com/datenklaus-app/datenklaus_webapp/wiki/Lexikon#phishing). 
 
 Siehe auch: https://de.wikipedia.org/wiki/Social_Engineering_(Sicherheit) 
+
+#### URL 
 
 #### WLAN
