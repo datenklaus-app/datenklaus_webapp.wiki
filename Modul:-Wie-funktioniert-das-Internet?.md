@@ -22,7 +22,7 @@ Unter dem Begriff „Internet“ versteht man unzählige Computernetzwerke oder 
 
 #### Karte3: Internet-Basics 2 / "Rechner, Laptop, Smartphone, Tablet"
 
-Um dieses Netzwerk nutzen zu können brauchst du ein Gerät, dass dir den Zugang zum Internet ermöglicht (??und fähig ist, die empfangenen Daten richtig anzuzeigen (so ermöglicht z.B. ein Webbrowser die Darstellung des Quellcodes einer Website)??. Mit einem Smartphone, Rechner, Laptop oder Tablet kannst du auf Inhalte, die im Internet zur Verfügung gestellt werden, zugreifen. 
+Um dieses Netzwerk nutzen zu können brauchst du ein Gerät, dass dir den Zugang zum Internet ermöglicht (??und fähig ist, die empfangenen Daten richtig anzuzeigen (so ermöglicht z.B. ein Webbrowser die Darstellung des Quellcodes einer Webseite)??. Mit einem Smartphone, Rechner, Laptop oder Tablet kannst du auf Inhalte, die im Internet zur Verfügung gestellt werden, zugreifen. 
 
 *Bild Internet2: Zugang zum Computernetzwerk "Internet" via Gerät* 
 
@@ -34,9 +34,9 @@ Wichtig für einen Zugang ist die Verbindung deines Gerät mit dem Internet. Die
 
 *Bild Internet4*
 
-#### Karte5: Internet-Basics 4 / "Zugriff auf Websites, Apps oder andere Dienstleistungen" 
+#### Karte5: Internet-Basics 4 / "Zugriff auf Webseiten, Apps oder andere Dienstleistungen" 
 
-Du benötigst also neben einem Gerät auch eine Verbindung zum Gerät. Dies ermöglicht dir einen Zugriff auf alle, öffentlich zugänglichen, Punkte im Netzwerkverbund "Internet" - meist sind dies Server, auf denen Websites oder andere Dienstleistungen wie z.B. Appinhalte gelagert sind. Möchtest du z.B. die Website "www.klicksafe.de" aufrufen, schickt dein Gerät zuerst eine Anfrage an den Server (auf dem der Quellcode der Website gelagert wird) und erhält daraufhin alle Daten, die zur Darstellung der Seite im Browser notwendig sind. 
+Du benötigst also neben einem Gerät auch eine Verbindung zum Gerät. Dies ermöglicht dir einen Zugriff auf alle, öffentlich zugänglichen, Punkte im Netzwerkverbund "Internet" - meist sind dies Server, auf denen Webseiten oder andere Dienstleistungen wie z.B. Appinhalte gelagert sind. Möchtest du z.B. die Webseite "www.klicksafe.de" aufrufen, schickt dein Gerät zuerst eine Anfrage an den Server (auf dem der Quellcode der Webseite gelagert wird) und erhält daraufhin alle Daten, die zur Darstellung der Seite im Browser notwendig sind. 
 
 *Animation Bilder Internet 5-8*
 
@@ -62,4 +62,4 @@ tba
 
 #### Beispiel: Vergleich Internet mit Briefversand (bei Bedarf)
 
-Vereinfacht lässt sich diese Form des Datenaustauschs mit dem Versand von Briefen oder Paketen vergleichen: Um eine korrekte Zustellung eines Briefs (oder einer E-Mail) zu gewährleisten, muss dieser mit einer Empfänger-Adresse versehen werden, damit sie der oder die richtige Empfänger*in auch erhalten kann. Sollte die Adresse nicht korrekt sein, oder ist die Person umgezogen, wird der Brief an den Absender zurückgesendet oder an die neue Adresse weitergeleitet. Und so funktioniert das auch im Internet: Ist ein Server nicht erreichbar oder kann keine Verbindung hergestellt werden, wird dir eine Fehlermeldung angezeigt - der Dienst steht dann (erstmal) nicht zur Verfügung und du musst es später nochmal versuchen. (Ist eine Website umgezogen, wird deine Anfrage, die Website besuchen zu wollen, ebenfalls weitergeleitet - wie bei einem Nachsendeauftrag bei der Post.)
+Vereinfacht lässt sich diese Form des Datenaustauschs mit dem Versand von Briefen oder Paketen vergleichen: Um eine korrekte Zustellung eines Briefs (oder einer E-Mail) zu gewährleisten, muss dieser mit einer Empfänger-Adresse versehen werden, damit sie der oder die richtige Empfänger*in auch erhalten kann. Sollte die Adresse nicht korrekt sein, oder ist die Person umgezogen, wird der Brief an den Absender zurückgesendet oder an die neue Adresse weitergeleitet. Und so funktioniert das auch im Internet: Ist ein Server nicht erreichbar oder kann keine Verbindung hergestellt werden, wird dir eine Fehlermeldung angezeigt - der Dienst steht dann (erstmal) nicht zur Verfügung und du musst es später nochmal versuchen. (Ist eine Webseite umgezogen, wird deine Anfrage, die Webseite besuchen zu wollen, ebenfalls weitergeleitet - wie bei einem Nachsendeauftrag bei der Post.)
