@@ -64,16 +64,6 @@ Wofür nutzt du das Internet hauptsächlich? Entscheide dich für eine Antwortm�
 
 *Ziel*: Sensibilisierung bzw. erste Reflexion über eigenes Nutzungsverhalten bzw. die Nutzung digitaler Dienste  
 
-Erläuterungen: 
-
-- Warum verbringen wir oftmals mehr Zeit im Internet oder am Smartphone/Tablet, als wir eigentlich wollen?
-
-Dienstleistungen wie Apps oder Plattformen werden so gestaltet, dass man möglichst viel Zeit auf oder mit ihnen verbringt. So kann man z.B. auf Facebook oder Instagram ewig weiterscrollen, ohne an ein "Ende" zu kommen, denn uns werden kontinuierlich Beiträge angezeigt. Und auch auf Youtube gibt es die Funktion "Autoplay", so dass nach Beenden eines Videos direkt das nächste abgespielt wird. 
-Wir müssen uns bewusst dazu entscheiden, die Webseite oder das Programm zu schließen oder zu verlassen. Das kann schwierig sein, wenn man gedankenverloren auf den Bildschirm starrt :) 
-Deshalb merke dir: Du hast die Entscheidung darüber, wieviel Zeit zu etwas widmen möchtest. Wenn du genervt von deinem Nutzungsverhalten sein solltest, mach dir bewusst, dass du die immer Wahl hast und schalte ab! 
-
-
-
 ______
 
 # Start (Links führen zum Git der Uni Leipzig!)
