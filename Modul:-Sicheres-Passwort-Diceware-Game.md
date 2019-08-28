@@ -39,7 +39,7 @@ Falls die Verwendung eines Sonderzeichens, eines Großbuchstabens oder einer Zah
 
 #### Karte Eingabefeld/Würfelergebnisse 
 
-Kurzerklärung:
+Kurzerklärung: **Nur wenn Erklärung mit Hinweisen nicht auf der Karte des Eingabefelds zu finden ist!**
 
 1. Werfe fünf Würfel und gebe das Ergebnis in das untenstehende Eingabefeld ein. 
 2. Wiederhole diesen Vorgang bis du fünf unterschiedliche Wörter - deine Passphrase - angezeigt bekommst. 
