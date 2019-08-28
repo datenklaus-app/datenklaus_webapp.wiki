@@ -75,7 +75,7 @@ Das "s" steht für "Secure" und soll für eine abhörsichere (da verschlüsselte
 
 #### Internet of Things
 
-Unter dem Sammelbegriff "Internet of Things" (dt.: "Internet der Dinge") lassen sich 
+Im "Internet of Things" (dt.: "Internet der Dinge") 
 
 #### Open Educational Resource
 
