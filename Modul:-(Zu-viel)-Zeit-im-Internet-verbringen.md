@@ -10,9 +10,9 @@
 *Klick: Weiter*
 
 #### 2. Karte: Text 
-Um genau zu sein: 64% der Befragten befürchten, ihre Zeit durch Online-Aktivitäten zu verschwenden [1]. Dennoch wird jedem oder jeder Zweiten ohne Internet auch gern mal schnell langweilig. Das Internet kann Fluch und Segen zugleich sein, besonders im Hinblick auf datenschutzrelevante Themen. Und da 69% der Meinung sind, in der Schule nicht ausreichend praktisches Wissen im Hinblick auf Datenschutz und Datensicherheit vermittelt zu bekommen, wollen wir das - gemeinsam mit euch - ändern!
+Um genau zu sein: 64% der Befragten befürchten, ihre Zeit durch Online-Aktivitäten zu verschwenden*. Dennoch wird jedem oder jeder Zweiten ohne Internet auch gern mal schnell langweilig. Das Internet kann Fluch und Segen zugleich sein, besonders im Hinblick auf datenschutzrelevante Themen. Und da 69% der Meinung sind, in der Schule nicht ausreichend praktisches Wissen im Hinblick auf Datenschutz und Datensicherheit vermittelt zu bekommen, wollen wir das - gemeinsam mit euch - ändern!
 
-[1] Alle Angaben stammen aus der [DIVSI U25-Studie](https://www.bmfsfj.de/bmfsfj/neue-studie-zur--generation-internet--vorgestellt/130738): "Euphorie war gestern. Die 'Generation Internet' zwischen Glück und Abhängigkeit" (2018)
+*Alle Angaben stammen aus der [DIVSI U25-Studie](https://www.bmfsfj.de/bmfsfj/neue-studie-zur--generation-internet--vorgestellt/130738): "Euphorie war gestern. Die 'Generation Internet' zwischen Glück und Abhängigkeit" (2018)
 
 *Klick: Zurück/Weiter*
 
