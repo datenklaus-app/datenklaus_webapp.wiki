@@ -20,35 +20,38 @@ H
 
 I 
 
-- Internet of Things ("IoT")
+- Internet of Things ("IoT") ✅ 
 
 M
 
 - Malware ✅ 
 
-O
+
 
 - Open Educational Resource ✅ 
-- Open Source
+- Open Source ✅ 
 
 P
+
+- Passwort-Manager
 
 - Phishing ✅ 
 
 Q
 
-- Quellcode
+- Quellcode ✅ 
 
 S
 
-- Social Engineering ✅ 
+- Social Engineering ✅
 
-U
-- URL
+T
+
+- Tracking ✅
 
 W
 
-- WLAN
+- WLAN ✅ 
 
 #### Backbone
 
@@ -75,13 +78,24 @@ Das "s" steht für "Secure" und soll für eine abhörsichere (da verschlüsselte
 
 #### Internet of Things
 
-Im "Internet of Things" (dt.: "Internet der Dinge") 
+"Internet of Things" (dt.: "Internet der Dinge") ist ein Sammelbegriff für verschiedene Technologien bzw. Objekte, die an das Internet angebunden sind und darüber Daten austauschen können. Diese Objekte verfügen über eine individuelle, virtuelle Repräsentation, die es ihnen ermöglicht, Informationen (in Form von Daten) zu übermitteln. 
+
+Dabei lassen sich grob zwei Varianten der Informationsübermittlung unterscheiden, die auf unterschiedlichen Technologien beruhen können und hier anhand zweier Beispiele erklärt werden sollen:
+
+1. Online-Sendungsverfolgung: Die Verfolgung (oder auch: "Tracking") einer Lieferung geschieht meist über einen Strich- bzw. Barcode oder eines QR-Codes. Dadurch lässt sich der Standort eines Pakets ermitteln und online nachvollziehen.
+2. SmartHome-Technologien sollen den Menschen unterstützen. Dies wird durch den Einsatz verschiedener Sensoren oder Kameras, die an das Internet angebunden sind, ermöglicht. So kann ein smarter Kühlschrank ein Foto seines Innenlebens machen und unterwegs einen Einkauf erleichtern. Oder aber man nutzt Alexa, die als Sprachassistenten unterstützend zuhause eingesetzt werden kann. 
 
 #### Open Educational Resource
 
 „Open Educational Resourcs“ (kurz: OER) bedeutet übersetzt „Offen zugängliche Lehrmaterialien“. OER sind unter einer freien Lizenz zur Verfügung gestellte, oftmals editierbare, mediale Inhalte aller Art. Darunter fallen sowohl Text-, als auch Audio- und Videoinhalte, zudem Programme, Tools und Techniken zur Wissenssteigerung. Eine Beispiel-OER, die jeder kennt, ist Wikipedia. Unter jedem Artikel ist die Lizenzgebung eingetragen, die eine relativ freie Verwendung von Inhalten ermöglicht.
 
 #### Open Source
+
+Open Source bezeichnet Software, deren Quellcode einsehbar ist und von anderen (teilweise) verwendet und verändert werden kann. In manchen Fällen steht die Software kostenlos zur Verfügung. 
+
+Weitere Infos: https://de.wikipedia.org/wiki/Open_Source 
+
+Übrigens: Datenklaus ist auch Open Source und steht kostenlos zur Verfügung. Unseren Quellcode kannst du [hier](https://github.com/datenklaus-app) einsehen. 
 
 #### Malware
 
@@ -101,6 +115,8 @@ Weitere Hinweise zur Überprüfung von potentiellen Phishing-Mails inklusive Tes
 
 #### Quellcode
 
+Als Quellcode oder Quelltext bezeichnet man den von Menschen lesbaren Text eines Computerprogramms. Dieser wird in einer Programmiersprache verfasst und ist nach einer elektronischen Übersetzung vom Computer verarbeitbar. 
+
 #### Karte Social Engineering 
 
 *Social Engineering* (oder auch *Social Hacking*) kann im Bereich der Datensicherheit zu einem ernsthaften Problem werden. Durch die gezielte Annäherung an eine Person erhofft man sich einen Zugang zu geschützten Daten oder Informationen. Denn Menschen sind, ebenso wie technische Systeme, nicht perfekt: Sie sind manipulierbar und machen Fehler. 
@@ -113,6 +129,11 @@ Beispiele von Social Engineering:
 
 Siehe auch: https://de.wikipedia.org/wiki/Social_Engineering_(Sicherheit) 
 
-#### URL 
+#### Tracking
+
+Tracking leitet sich aus dem englischen "to track" für "verfolgen, rückverfolgen" ab und bezeichnet verschiedene Methoden mit denen Objekte, Daten oder das Nutzungsverhalten von Internetnutzenden nachvollzogen und analysiert werden kann. Wie deine Daten gesammelt, nachverfolgt und analysiert werden können und was du dagegen tun kannst, erfährt du ausführlich im Modul "Trackingmethoden und Gegenmaßnahmen". 
 
 #### WLAN
+
+Als WLAN ("Wireless Local Area Network") bezeichnet man ein lokales Funknetz, dass dir einen drahtlosen Zugang ins Internet ermöglicht. 
+
