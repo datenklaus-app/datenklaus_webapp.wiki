@@ -19,3 +19,4 @@ Weitere Informationen zum Thema Browser-Tracking findest du hier: https://myshad
 #### NoScript
 #### Passwort-Manager
 #### uBlock
+#### Soni Control
