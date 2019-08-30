@@ -20,3 +20,4 @@ Weitere Informationen zum Thema Browser-Tracking findest du hier: https://myshad
 #### Passwort-Manager
 #### uBlock
 #### Soni Control
+#### Firefox Browser  & Firefox Klar für Smartphones
