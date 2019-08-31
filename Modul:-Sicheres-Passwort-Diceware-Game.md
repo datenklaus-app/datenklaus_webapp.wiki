@@ -9,7 +9,7 @@ Mithilfe von fünf Würfeln und einer langen Wortliste können wir uns ans Werk 
 
 #### Karte: Warum Diceware? 
 
-Durch das Zufallsprinzip der Methode und die Länge der Passphrase wird sichergestellt, dass dein Passwort nicht leicht zu erraten oder (technisch) einfach zu knacken ist. Das Problem bei selbstgewählten Passwörtern ist zudem oft, dass sie aus persönlichen Informationen zusammengesetzt sind, wie z.B. der Name deines Haustieres. Diese Informationen sind für Außenstehende, die dein Passwort wollen, leicht zugänglich und stellen im Bereich der Datensicherheit ein großes Problem dar, siehe hierzu auch unseren Lexikoneintrag zum Thema [*Social Engineering*](https://github.com/datenklaus-app/datenklaus_webapp/wiki/Lexikon#karte-social-engineering). 
+Durch das Zufallsprinzip der Methode und die Länge der Passphrase wird sichergestellt, dass dein Passwort nicht leicht zu erraten oder (technisch) einfach zu knacken ist. Das Problem bei selbstgewählten Passwörtern ist zudem oft, dass sie aus persönlichen Informationen zusammengesetzt sind, wie z.B. der Name deines Haustieres. Diese Informationen sind für Außenstehende, die dein Passwort wollen, leicht zugänglich und stellen im Bereich der Datensicherheit ein großes Problem dar, siehe [*Social Engineering*](https://github.com/datenklaus-app/datenklaus_webapp/wiki/Lexikon#karte-social-engineering). 
 Zusätzlich empfehlen wir dir die Nutzung eines *Passwort-Managers*. Die von dir gewürfelte Passphrase kannst du als Masterpasswort verwenden. Mehr Hinweise und Empfehlungen zur Verwendung eines Passwort-Managers findest du [hier](https://github.com/datenklaus-app/datenklaus_webapp/wiki/Lexikon#karte-passwort-manager).
 
 
