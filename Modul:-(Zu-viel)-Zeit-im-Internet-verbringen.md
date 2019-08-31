@@ -1,10 +1,3 @@
-- [Überarbeitetes Modul](https://github.com/datenklaus-app/datenklaus_webapp/wiki/Modul:-(Zu-viel)-Zeit-im-Internet-verbringen#%C3%9Cberarbeitetes-modulablauf)
-- [Annis früher ausgearbeitetes Modul zum Thema](https://github.com/datenklaus-app/datenklaus_webapp/wiki/Modul:-(Zu-viel)-Zeit-im-Internet-verbringen#start-links-f%C3%BChren-zum-git-der-uni-leipzig)
-
-## Überarbeitetes Modul/Ablauf
-
-### Hinführung zum Thema
-
 #### 1. Karte: Comic Simon
 
 *Klick: Weiter*
