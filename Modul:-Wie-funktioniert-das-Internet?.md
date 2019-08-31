@@ -52,14 +52,4 @@ Diese Daten werden, gebündelt in sogenannten Datenpaketen, auf ihre Reise durch
 
 Wie aus diesen technischen Daten personalisierte Daten werden können, erfährst du im Modul "Trackingmethoden und Gegenmaßnahmen". 
 
-*Weiter zum Modul "Trackingmethoden und Gegenmaßnahmen* (nach Freigabe durch Lehrkraft?)
-
-_____
-
-#### Alternative Weltspiel: Wie funktioniert das Internet
-
-tba
-
-#### Beispiel: Vergleich Internet mit Briefversand (bei Bedarf)
-
-Vereinfacht lässt sich diese Form des Datenaustauschs mit dem Versand von Briefen oder Paketen vergleichen: Um eine korrekte Zustellung eines Briefs (oder einer E-Mail) zu gewährleisten, muss dieser mit einer Empfänger-Adresse versehen werden, damit sie der oder die richtige Empfänger*in auch erhalten kann. Sollte die Adresse nicht korrekt sein, oder ist die Person umgezogen, wird der Brief an den Absender zurückgesendet oder an die neue Adresse weitergeleitet. Und so funktioniert das auch im Internet: Ist ein Server nicht erreichbar oder kann keine Verbindung hergestellt werden, wird dir eine Fehlermeldung angezeigt - der Dienst steht dann (erstmal) nicht zur Verfügung und du musst es später nochmal versuchen. (Ist eine Webseite umgezogen, wird deine Anfrage, die Webseite besuchen zu wollen, ebenfalls weitergeleitet - wie bei einem Nachsendeauftrag bei der Post.)
+*Weiter zum Modul "Trackingmethoden und Gegenmaßnahmen*
