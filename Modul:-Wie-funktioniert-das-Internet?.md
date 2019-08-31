@@ -10,8 +10,6 @@ Und das führt uns zur ersten und wichtigsten Regel des Internets:
 
 1. **Bei der Internetnutzung werden Daten verarbeitet. Immer!**
 
-Um was für Daten es sich hierbei handelt wirst du nach Abschluss der Internet-Basics erfahren.
-
 #### Karte2: Internet Basics 1 / "INTERNET"
 
 Unter dem Begriff „Internet“ versteht man unzählige Computernetzwerke oder Server, die zu einem großen Verbund zusammengeschlossen sind und zwischen den einzelnen Netzwerken Datenpakete austauschen können. Diese Netzwerke kommunizieren auf der Basis verschiedener Internetprotokolle miteinander. Verbunden sind sie über Kabel und "Knotenpunkte", die die Pakete zum Zielort weiterleiten. Diese materielle Infrastruktur des Internets wird auch "Backbone" genannt.
@@ -22,7 +20,7 @@ Unter dem Begriff „Internet“ versteht man unzählige Computernetzwerke oder 
 
 #### Karte3: Internet-Basics 2 / "Rechner, Laptop, Smartphone, Tablet"
 
-Um dieses Netzwerk nutzen zu können brauchst du ein Gerät, dass dir den Zugang zum Internet ermöglicht (??und fähig ist, die empfangenen Daten richtig anzuzeigen (so ermöglicht z.B. ein Webbrowser die Darstellung des Quellcodes einer Webseite)??. Mit einem Smartphone, Rechner, Laptop oder Tablet kannst du auf Inhalte, die im Internet zur Verfügung gestellt werden, zugreifen. 
+Um dieses Netzwerk nutzen zu können brauchst du ein Gerät, dass dir den Zugang zum Internet ermöglicht. Mit einem Smartphone, Rechner, Laptop oder Tablet kannst du auf Inhalte, die im Internet zur Verfügung gestellt werden, zugreifen. 
 
 *Bild Internet2: Zugang zum Computernetzwerk "Internet" via Gerät* 
 
@@ -52,9 +50,11 @@ Für die Internetnutzung ist eine Verarbeitung von Daten notwendig: Mithilfe von
 
 Diese Daten werden, gebündelt in sogenannten Datenpaketen, auf ihre Reise durch das Internet zum Zielort geschickt. Jedes internetfähige Gerät, sowie Server oder Rechner hat eine ihm zugewiesene, individuelle Adresse. So wird sichergestellt, dass die Pakete am richtigen Ort ankommen. 
 
-Wie aus diesen technischen Daten personalisierte Daten werden können, erfährst du im Modul "Trackingmethoden". 
+Wie aus diesen technischen Daten personalisierte Daten werden können, erfährst du im Modul "Trackingmethoden und Gegenmaßnahmen". 
 
 *Weiter zum Modul "Trackingmethoden und Gegenmaßnahmen* (nach Freigabe durch Lehrkraft?)
+
+_____
 
 #### Alternative Weltspiel: Wie funktioniert das Internet
 
