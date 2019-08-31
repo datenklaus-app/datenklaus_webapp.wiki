@@ -4,7 +4,7 @@
 
 *Warum muss ich wissen, wie das Internet funktioniert?*
 
-Zu wissen, wie eine Technologie funktioniert, ist nicht immer notwendig: So können dir bestimmt nur wenige Menschen die Funktionsweise einer Mikrowelle erklären, obwohl sie täglich eine benutzen. Eine Mikrowelle wird jedoch in den meisten Fällen keine Daten verarbeiten, senden oder empfangen und somit potentiell Rückschlüsse auf dein Verhalten liefern können, wie es z.B. bei der Verwendung des Smartphones der Fall ist. Deshalb ist es wichtig, dass du für einen souveränen Umgang mit dem Internet über ein Grundverständnis der Funktionsweise (oder kürzer: Grundwissen) verfügst. 
+Zu wissen, wie eine Technologie funktioniert, ist nicht immer notwendig: So können dir bestimmt nur wenige Menschen die Funktionsweise einer Mikrowelle erklären, obwohl sie täglich eine benutzen. Eine Mikrowelle wird jedoch in den meisten Fällen keine Daten verarbeiten, senden oder empfangen und somit potentiell Rückschlüsse auf dein Verhalten liefern können, wie es z.B. bei der Verwendung des Smartphones der Fall ist. Deshalb ist es wichtig, dass du für einen souveränen Umgang mit dem Internet über eine Grundkenntnis verfügst. 
 
 Und das führt uns zur ersten und wichtigsten Regel des Internets:
 
@@ -12,7 +12,7 @@ Und das führt uns zur ersten und wichtigsten Regel des Internets:
 
 #### Karte2: Internet Basics 1 / "INTERNET"
 
-Unter dem Begriff „Internet“ versteht man unzählige Computernetzwerke oder Server, die zu einem großen Verbund zusammengeschlossen sind und zwischen den einzelnen Netzwerken Datenpakete austauschen können. Diese Netzwerke kommunizieren auf der Basis verschiedener Internetprotokolle miteinander. Verbunden sind sie über Kabel und "Knotenpunkte", die die Pakete zum Zielort weiterleiten. Diese materielle Infrastruktur des Internets wird auch "Backbone" genannt.
+Unter dem Begriff „Internet“ versteht man unzählige Computernetzwerke oder Server, die zu einem großen Verbund zusammengeschlossen sind und zwischen den einzelnen Netzwerken Datenpakete austauschen können. Diese Netzwerke kommunizieren auf der Basis verschiedener Internetprotokolle miteinander. Verbunden sind sie über Kabel und "Knotenpunkte", die die Pakete zum Zielort weiterleiten. Diese materielle Infrastruktur des Internets wird auch "[Backbone](https://github.com/datenklaus-app/datenklaus_webapp/blob/master/lexicon/entries/Backbone.md)" genannt.
 
 *Bild Internet1: Computernetzwerk "Internet"*
 
@@ -34,7 +34,7 @@ Wichtig für einen Zugang ist die Verbindung deines Gerät mit dem Internet. Die
 
 #### Karte5: Internet-Basics 4 / "Zugriff auf Webseiten, Apps oder andere Dienstleistungen" 
 
-Du benötigst also neben einem Gerät auch eine Verbindung zum Gerät. Dies ermöglicht dir einen Zugriff auf alle, öffentlich zugänglichen, Punkte im Netzwerkverbund "Internet" - meist sind dies Server, auf denen Webseiten oder andere Dienstleistungen wie z.B. Appinhalte gelagert sind. Möchtest du z.B. die Webseite "www.klicksafe.de" aufrufen, schickt dein Gerät zuerst eine Anfrage an den Server (auf dem der Quellcode der Webseite gelagert wird) und erhält daraufhin alle Daten, die zur Darstellung der Seite im Browser notwendig sind. 
+Du benötigst also neben einem Gerät auch eine Verbindung zum Gerät. Dies ermöglicht dir einen Zugriff auf alle, öffentlich zugänglichen, Punkte im Netzwerkverbund "Internet" - meist sind dies Server, auf denen Webseiten oder andere Dienstleistungen wie z.B. Appinhalte gelagert sind. Möchtest du z.B. die Webseite "www.klicksafe.de" aufrufen, schickt dein Gerät zuerst eine Anfrage an den Server (auf dem der [Quellcode](https://github.com/datenklaus-app/datenklaus_webapp/blob/master/lexicon/entries/Quellcode.md) der Webseite gelagert wird) und erhält daraufhin alle Daten, die zur Darstellung der Seite im Browser notwendig sind. 
 
 *Animation Bilder Internet 5-8*
 
@@ -45,7 +45,7 @@ Du erinnerst dich an die erste Regel des Internets:
 Für die Internetnutzung ist eine Verarbeitung von Daten notwendig: Mithilfe von Internetprotokollen wird unter anderem eine korrekte Übermittlung und Darstellung der angeforderten Inhalte ermöglicht. Dabei werden verschiedene Informationen zwischen deinem Gerät und dem Server ausgetauscht. Dazu gehören unter anderem:
 
 - Datum und Uhrzeit der Anfrage
-- deine IP-Adresse (sozusagen dein virtueller Briefkasten) oder bei der Nutzung des Mobilfunknetzes deine IMAI 
+- deine IP-Adresse (sozusagen dein virtueller Briefkasten)
 - Geräteinformationen und Browserinformationen, damit sichergestellt werden kann, dass Inhalte korrekt angezeigt werden
 
 Diese Daten werden, gebündelt in sogenannten Datenpaketen, auf ihre Reise durch das Internet zum Zielort geschickt. Jedes internetfähige Gerät, sowie Server oder Rechner hat eine ihm zugewiesene, individuelle Adresse. So wird sichergestellt, dass die Pakete am richtigen Ort ankommen. 
