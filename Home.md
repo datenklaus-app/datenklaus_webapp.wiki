@@ -2,9 +2,7 @@
 
 Hier findet sich der Content der App "Datenklaus".
 
-* #### [Dokumentation einer Unterrichtsstunde](Dokumentation-eines-Lernszenarios-bzw.-Unterrichtsstunde) bzw. eines Lernszenarios im Rahmen eines Workshops
-
-* #### [Nutzungshandbuch für Gatekeeper*innen](Nutzungshandbuch) 
+* #### [Manual für Gatekeeper*innen und Interessierte](Manual) 
 
 * #### [Lexikon](https://github.com/datenklaus-app/datenklaus_webapp/wiki/Lexikon)
 
