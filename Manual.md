@@ -4,14 +4,14 @@
 
 ## Inhaltsangabe
 
-- Datenklaus im Überblick
-- Inhalte: Modulbeschreibungen und Aufbau
-- Informationen für Lehrkräfte und Interessierte
-  - Detaillierte Beschreibung der Funktionen
-  - Einsatzmöglichkeiten von Datenklaus
-  - notwendige Vorbereitungen und Ablauf eines Lernszenarios mit Datenklaus
-- Kontakt 
-- Impressum
+- [Datenklaus im Überblick](https://github.com/datenklaus-app/datenklaus_webapp/wiki/Manual#datenklaus-im-%C3%9Cberblick)
+- [Inhalte: Modulbeschreibungen und Aufbau](https://github.com/datenklaus-app/datenklaus_webapp/wiki/Manual#inhalte-modulbeschreibungen-und-aufbau)
+- [Informationen für Lehrkräfte und Interessierte](https://github.com/datenklaus-app/datenklaus_webapp/wiki/Manual#informationen-f%C3%BCr-lehrkr%C3%A4fte-und-interessierte)
+  - [Detaillierte Beschreibung der Funktionen](https://github.com/datenklaus-app/datenklaus_webapp/wiki/Manual#detaillierte-beschreibung-der-funktionen)
+  - [Einsatzmöglichkeiten von Datenklaus](https://github.com/datenklaus-app/datenklaus_webapp/wiki/Manual#einsatzm%C3%B6glichkeiten-von-datenklaus)
+  - [Unterrichtsstunde / Lernszenario "Datenklaus"](https://github.com/datenklaus-app/datenklaus_webapp/wiki/Manual#unterrichtsstunde--lernszenario-datenklaus)
+- [Kontakt](https://github.com/datenklaus-app/datenklaus_webapp/wiki/Manual#kontakt)
+- [Impressum](https://github.com/datenklaus-app/datenklaus_webapp/wiki/Manual#impressum)
 
 ## Datenklaus im Überblick
 
