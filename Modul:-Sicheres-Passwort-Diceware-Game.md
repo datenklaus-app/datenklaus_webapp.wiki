@@ -2,14 +2,14 @@
 
 #### Karte: Text mit Bild / Spielprinzip
 
-Für das Erstellen eines sicheren Passworts ist vor allem eins wichtig: Der Zufall. Und wie du vielleicht weißt, ist das Ergebnis eines ungezinkten (d.h. nicht manipulierten) Würfelwurfs immer zufällig - denn es steht nicht zu Beginn fest, wieviele Augen angezeigt werden. Diesen Zufall machen wir uns hier zunutze. 
-Mithilfe von fünf Würfeln und einer langen Wortliste können wir uns ans Werk machen: In der Liste findest du alle würfelbaren Zahlenkombinationen (wir haben nachgezählt: 7776). Du würfelst also fünf Würfel - heraus kommt eine zufällige Zahlenkombination, die für ein bestimmtes Wort steht, das du dir notierst. Das Ganze wiederholst du fünfmal und am Ende hast du fünf zufällig gewürfelte Wörter, eine sogenannte "Passphrase", die du als Passwort verwenden kannst. 
+Für das Erstellen eines sicheren Passworts ist vor allem eins wichtig: Der Zufall. Das Ergebnis eines ungezinkten (d.h. nicht manipulierten) Würfelwurfs ist immer zufällig - denn es steht nicht zu Beginn fest, wieviele Augen angezeigt werden. Diesen Zufall machen wir uns hier zunutze. 
+Mithilfe von fünf Würfeln und einer langen Wortliste können wir uns ans Werk machen. Jedes Würfelergebnis entspricht einem bestimmten Wort und nach fünf Runden hast du eine sogenannte "Passphrase" - deine neues Passwort. 
 
 *Klick: weiter*
 
 #### Karte: Warum Diceware? 
 
-Durch das Zufallsprinzip der Methode und die Länge der Passphrase wird sichergestellt, dass dein Passwort nicht leicht zu erraten oder (technisch) einfach zu knacken ist. Das Problem bei selbstgewählten Passwörtern ist zudem oft, dass sie aus persönlichen Informationen zusammengesetzt sind, sei es dein Geburtsdatum, der Name deines Haustieres oder dein Lieblingsgericht. Diese Informationen sind für Außenstehende, die dein Passwort wollen, leicht zugänglich und stellen im Bereich der Datensicherheit ein großes Problem dar, siehe hierzu auch unseren Lexikoneintrag zum Thema [*Social Engineering*](https://github.com/datenklaus-app/datenklaus_webapp/wiki/Lexikon#karte-social-engineering). 
+Durch das Zufallsprinzip der Methode und die Länge der Passphrase wird sichergestellt, dass dein Passwort nicht leicht zu erraten oder (technisch) einfach zu knacken ist. Das Problem bei selbstgewählten Passwörtern ist zudem oft, dass sie aus persönlichen Informationen zusammengesetzt sind, wie z.B. der Name deines Haustieres. Diese Informationen sind für Außenstehende, die dein Passwort wollen, leicht zugänglich und stellen im Bereich der Datensicherheit ein großes Problem dar, siehe hierzu auch unseren Lexikoneintrag zum Thema [*Social Engineering*](https://github.com/datenklaus-app/datenklaus_webapp/wiki/Lexikon#karte-social-engineering). 
 Zusätzlich empfehlen wir dir die Nutzung eines *Passwort-Managers*. Die von dir gewürfelte Passphrase kannst du als Masterpasswort verwenden. Mehr Hinweise und Empfehlungen zur Verwendung eines Passwort-Managers findest du [hier](https://github.com/datenklaus-app/datenklaus_webapp/wiki/Lexikon#karte-passwort-manager).
 
 
