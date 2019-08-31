@@ -49,7 +49,7 @@ Unter Einbezug grafischer Modelle werden grundlegende Kenntnisse über die Inter
 
 #### Trackingmethoden und Gegenmaßnahmen
 
-tba
+Das Modul Trackingmethoden und Gegenmaßnahmen thematisiert die Aktivitätenverfolgung von Nutzer*innen online. Der Schwerpunkt liegt auf den technischen Möglichkeiten des Trackings, welche anhand von anschaulichen Beispielen thematisiert werden. Weiterhin geht es darum, mit welchen einfachen oder auch komplexeren Maßnahmen die unterschiedlichen Tracking Praxen unterbunden werden können.
 
 #### Profilbildung und persönliche Daten
 
