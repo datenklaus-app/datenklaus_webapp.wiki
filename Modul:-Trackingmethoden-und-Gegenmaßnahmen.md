@@ -1,4 +1,4 @@
-##Trackingmethoden und Gegenmaßnahmen##
+##Trackingmethoden und Gegenmaßnahmen
 ###Was ist Tracking?###
 Fast jede unserer Handlungen, Bewegungen und Äußerungen im Internet werden registriert, gespeichert und analysiert. Diese Aufzeichnung unseres Nutzungsverhaltens und Datenverkehrs wird als Tracking oder Web-Tracking bezeichnet.
 Tracking betrifft unter anderem Seitenaufrufe und Clicks, Konsumverhalten, Kommunikation und soziale Verbindungen. Auf all dies können Unternehmen zugreifen, deren Online-Angebote wir in Anspruch nehmen. Viel häufiger als von den Unternehmen, denen wir wissentlich unsere Daten übermitteln, werden wir aber von sogenannten Drittanbietern im Hintergrund getrackt. Je mehr Webseiten und Anwendungen mit solchen Drittanbietern kooperieren, desto genauer können sich Drittanbieter ein Bild über unser Nutzungsverhalten machen, ohne dass wir davon etwas wirklich mitbekommen. Durch die erfolgreiche Kombination unterschiedlicher Tracking-Methoden haben Tracker Zugriff auf nahezu alle unserer Online-Aktivitäten.
