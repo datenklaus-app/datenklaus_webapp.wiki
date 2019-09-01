@@ -16,19 +16,27 @@ Visualisierung der auf Webseiten eingesetzten Tracker
 
 Weitere Informationen zum Thema Browser-Tracking findest du hier: https://myshadow.org/browser-tracking (englisch!)
 
-#### NoScript / easy Alternative von Julian
 #### Passwort-Manager
-#### uBlock Origin
-Werbeblocker mit Trackingschutz
 
-- uBlock Origin entfernt Werbebanner und blockiert Tracking. Mit dem Browser-AddOn lässt sich nachvollziehen, welche Werbung und Werbetracker entfernt werden. 
+#### uBlock Origin
+Werbeblocker mit Trackingschutz. 
 - https://addons.mozilla.org/de/firefox/addon/ublock-origin/
+- uBlock Origin entfernt Werbebanner und blockiert Tracking. Mit dem Browser-AddOn lässt sich nachvollziehen, welche Werbung und Werbetracker entfernt werden. 
 - uBlock Origin glänzt mit besonders leichter Bedienbarkeit.
 
 #### Soni Control
+Sicherer Schutz vor Audio- und Ultraschalltracking.
+- https://play.google.com/store/apps/details?id=at.ac.fhstp.sonicontrol&hl=de
+- Soni Control verhindert einen Fremdzugriff auf Lautsprecher und Mikrofon.
+- Die App ist erhältlich für Android und Apple.
+
 #### Firefox Browser 
 ein sicherer Open Source Browser. 
+- https://www.mozilla.org/de/firefox/new/
 - Firefox ist der meistgenutzte Browser in Deutschland.
-- 
-Sicherer Browser für 
-#### Multi-Account Containers
+- Aufgrund der gebotenen Datenschutz-Möglichkeiten, dem offenen Quellcode und der vielen, qualitativ hochwertigen Open Source Erweiterungen empfehlen wir den Firefox Browser.
+
+#### Multi-Account Containers für Firefox
+bietet Schutz vor Common-ID Tracking, indem deine Online-Aktivitäten fein säuberlich von einander getrennt werden können.
+- https://addons.mozilla.org/de/firefox/addon/multi-account-containers/
+- Multi-Account Containers gibt es nur für den Firefox Browser.
