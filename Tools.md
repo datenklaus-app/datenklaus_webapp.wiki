@@ -26,5 +26,9 @@ Werbeblocker mit Trackingschutz
 - uBlock Origin glänzt mit besonders leichter Bedienbarkeit.
 
 #### Soni Control
-#### Firefox Browser  & Firefox Klar für Smartphones
+#### Firefox Browser 
+ein sicherer Open Source Browser. 
+- Firefox ist der meistgenutzte Browser in Deutschland.
+- 
+Sicherer Browser für 
 #### Multi-Account Containers
