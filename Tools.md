@@ -20,23 +20,24 @@ Weitere Informationen zum Thema Browser-Tracking findest du hier: https://myshad
 
 #### uBlock Origin
 Werbeblocker mit Trackingschutz. 
-- https://addons.mozilla.org/de/firefox/addon/ublock-origin/
 - uBlock Origin entfernt Werbebanner und blockiert Tracking. Mit dem Browser-AddOn lässt sich nachvollziehen, welche Werbung und Werbetracker entfernt werden. 
+- https://addons.mozilla.org/de/firefox/addon/ublock-origin/
 - uBlock Origin glänzt mit besonders leichter Bedienbarkeit.
 
 #### Soni Control
 Sicherer Schutz vor Audio- und Ultraschalltracking.
-- https://play.google.com/store/apps/details?id=at.ac.fhstp.sonicontrol&hl=de
 - Soni Control verhindert einen Fremdzugriff auf Lautsprecher und Mikrofon.
+- https://play.google.com/store/apps/details?id=at.ac.fhstp.sonicontrol&hl=de
 - Die App ist erhältlich für Android und Apple.
 
 #### Firefox Browser 
 ein sicherer Open Source Browser. 
-- https://www.mozilla.org/de/firefox/new/
 - Firefox ist der meistgenutzte Browser in Deutschland.
-- Aufgrund der gebotenen Datenschutz-Möglichkeiten, dem offenen Quellcode und der vielen, qualitativ hochwertigen Open Source Erweiterungen empfehlen wir den Firefox Browser.
+- https://www.mozilla.org/de/firefox/new/
+- Aufgrund der gebotenen Datenschutz-Möglichkeiten, dem offenen Quellcode und der vielen, qualitativ hochwertigen Open Source Erweiterungen empfehlen wir die Verwendung des Firefox Browsers.
 
 #### Multi-Account Containers für Firefox
-bietet Schutz vor Common-ID Tracking, indem deine Online-Aktivitäten fein säuberlich von einander getrennt werden können.
+bietet Schutz vor Common-ID Tracking.
+- Online-Aktivitäten können im selben Fenster von einander separiert werden, um Common ID Tracking zu verhindern.
 - https://addons.mozilla.org/de/firefox/addon/multi-account-containers/
 - Multi-Account Containers gibt es nur für den Firefox Browser.
