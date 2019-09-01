@@ -16,7 +16,7 @@ Visualisierung der auf Webseiten eingesetzten Tracker
 
 Weitere Informationen zum Thema Browser-Tracking findest du hier: https://myshadow.org/browser-tracking (englisch!)
 
-#### NoScript
+#### NoScript / easy Alternative von Julian
 #### Passwort-Manager
 #### uBlock
 #### Soni Control
