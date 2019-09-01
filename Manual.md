@@ -21,7 +21,7 @@ Datenklaus ist eine kostenlose Open Source-App zur spielerischen Erlangung von D
 
 #### Für wen ist Datenklaus gedacht?
 
-Die App richtet sich in erster Linie an Schüler*innen einer weiterführenden Schule (Sekundarstufe I), sowie an Lehrkräfte in ihrer Rolle als proaktive Gatekeeper *innen zur Weitergabe von Wissen. Auch außerhalb des Unterrichts steht Datenklaus beliebigen Organisationen und Personen zur Verwendung und Erweiterung offen: So freuen wir uns über die Kooperation mit der Jugendpresse Deutschland e.V. (Bundesverband junger Medienmachender), die Datenklaus zu Weiterbildungsmaßnahmen für die "Mobile Medienakademie Digital" im Themenbereich "Datenschutz und Datensicherheit" an Schulen einsetzen wird. 
+Die App richtet sich in erster Linie an Schüler*innen einer weiterführenden Schule (Sekundarstufe I), sowie an Lehrkräfte in ihrer Rolle als proaktive Gatekeeper *innen zur Weitergabe von Wissen. Auch außerhalb des Unterrichts steht Datenklaus beliebigen Organisationen und Personen zur Verwendung und Erweiterung offen: So freuen wir uns über die Kooperation mit der Jugendpresse Deutschland e.V. (Bundesverband junger Medienmachender), die Datenklaus zu Weiterbildungsmaßnahmen für die "Mobile Medienakademie Digital" im Themenbereich "Datenschutz und Datensicherheit" an Schulen einsetzen wird. 
 
 #### Wie ist Datenklaus anwendbar?
 
@@ -67,7 +67,7 @@ Datenklaus verfügt über ein seperates Lehrer*innen-Interface. So kann im Vorfe
 
 ### Detaillierte Beschreibung der Funktionen 
 
-Mit Screenshots
+Mit Screenshots (tbc) 
 
 - Klassenraum erstellen
 - Überblick Lehrer*innen-Interface
@@ -81,11 +81,11 @@ Bei der Entwicklung von Datenklaus wurde weitestgehend berücksichtigt, dass an 
 
 #### Schule mit eigenen Tablets
 
-Idealfall **TBA**
+Die Tablets werden vor dem Unterricht vorbereitet, indem das Programm installiert und ein Raum für die Klasse erstellt wird, welchem die Schüler*innen für die gemeinsame Bearbeitung der Modul beitreten. 
 
 #### Schule ohne Tablets
 
-Derzeit liegt Datenklaus als Prototyp für den Tabletanwendung vor. Das Programm wurde jedoch als Webanwendung entwickelt und kann deshalb auch in einem Webbrowser zum Einsatz kommen. Sollte Ihre Schule nicht über eigene Tablets verfügen, nehmen Sie Kontakt mit uns auf. Vielleicht verfügt ihre Schule über einen eigenen Server und die Anwendung kann von den Schüler*innen installiert werden? Bei Bedarf erstellen wir gerne eine einfache Anleitung.
+Derzeit liegt Datenklaus als Prototyp für die Tabletnutzung vor. Das Programm wurde jedoch als Webanwendung entwickelt und kann deshalb auch in einem Webbrowser zum Einsatz kommen. Sollte Ihre Schule nicht über eigene Tablets verfügen, nehmen Sie Kontakt mit uns auf. Vielleicht verfügt ihre Schule über einen eigenen Server und die Anwendung kann von den Schüler*innen installiert werden? Bei Bedarf erstellen wir gerne eine einfache Anleitung.
 
 #### Schule ohne (zuverlässiges) WLAN (aber Tablets)
 
@@ -119,7 +119,6 @@ Nicht der Idealfall, aber kein Grund auf Datenklaus zu verzichten, denn die App 
 - Je nach Modul: Diskussion der Umfrageergebnisse, Austausch über das Gelernte, Gruppenphasen zur Erarbeitung verschiedener Inhalte
 - Nach Abschluss der Module: Diskussion im Plenum (Was haben wir gelernt? Was war neu, was kannte ich schon? etc.)
 
-
 ## Kontakt
 
 https://datenklaus.org/
@@ -134,4 +133,3 @@ team@datenklaus.org
 Krohe, Dehm und Hohbach GbR
 Stünzer Str. 5 
 04318 Leipzig
-
